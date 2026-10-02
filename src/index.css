@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #08080a;
+    color: #f4f4f6;
+  }
+  
+  body {
+    background-color: #08080a;
+    color: #f4f4f6;
+    overflow-x: hidden;
+  }
+}
+
+/* Typography Utility Classes */
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c1c22;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c59b27;
+}
+
+/* Editorial Glassmorphism & Cards */
+.glass-panel {
+  background: rgba(13, 13, 17, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav {
+  background: rgba(8, 8, 10, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background: #0c0c0f;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid #1a1a20;
+}
+
+.glass-card:hover {
+  border-color: rgba(197, 155, 39, 0.35);
+  box-shadow: 0 10px 30px -10px rgba(197, 155, 39, 0.1);
+}
+
+/* Gold Glow Utilities */
+.radial-glow-gold {
+  background: radial-gradient(circle at 50% 50%, rgba(197, 155, 39, 0.12) 0%, rgba(8, 8, 10, 0) 70%);
+}
+
+/* Pill badge style matching reference site */
+.editorial-pill {
+  background-color: #121216;
+  border: 1px solid #22222a;
+  color: #d1d1d6;
+  transition: all 0.2s ease-in-out;
+}
+
+.editorial-pill:hover {
+  border-color: rgba(197, 155, 39, 0.6);
+  color: #e5b842;
+}
+
+/* Subtle Floating Animation */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
