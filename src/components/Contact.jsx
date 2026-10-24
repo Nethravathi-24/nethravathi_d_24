@@ -87,20 +87,20 @@ export const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 relative bg-[#08080a]">
+    <section id="contact" className="py-24 relative bg-[#0B0D06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="mb-16 space-y-4">
           <div className="flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#c59b27]" />
-            <span className="text-xs font-semibold tracking-[0.25em] text-[#c59b27] uppercase">
+            <span className="w-8 h-[1px] bg-[#b89b6f]" />
+            <span className="text-xs font-semibold tracking-[0.25em] text-[#b89b6f] uppercase">
               GET IN TOUCH
             </span>
           </div>
 
           <h2 className="text-4xl sm:text-6xl font-serif-display font-normal text-white leading-tight">
-            Let's <span className="italic text-[#c59b27] font-normal">Connect</span>.
+            Let's <span className="italic text-[#b89b6f] font-normal">Connect</span>.
           </h2>
           <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
             Open to software development, AI/ML, full-stack internships, campus placement opportunities, and tech collaborations.
@@ -111,7 +111,7 @@ export const Contact = () => {
           
           {/* Left Column: Contact Cards */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="glass-card rounded-3xl p-8 sm:p-10 border border-[#1f1f26] bg-[#0c0c0f] space-y-6">
+            <div className="glass-card rounded-3xl p-8 sm:p-10 border border-[#b89b6f]/20 bg-[#060701] space-y-6">
               <h3 className="text-2xl font-serif-display font-normal text-white mb-2">
                 Contact Information
               </h3>
@@ -121,18 +121,18 @@ export const Contact = () => {
 
               <div className="space-y-4 pt-2">
                 {/* Email Card with Copy Helper */}
-                <div className="flex items-center justify-between p-4 rounded-xl bg-[#141419] border border-[#22222a] hover:border-[#c59b27]/40 transition-all group">
+                <div className="flex items-center justify-between p-4 rounded-xl bg-[#060701] border border-[#b89b6f]/25 hover:border-[#b89b6f]/40 transition-all group">
                   <a
                     href={personal.socialLinks.email}
                     className="flex items-center space-x-4 flex-1 min-w-0"
                     title="Click to compose email"
                   >
-                    <div className="p-3 rounded-lg bg-[#181820] text-[#c59b27] border border-[#25252e] group-hover:scale-105 transition-transform shrink-0">
+                    <div className="p-3 rounded-lg bg-[#060701] text-[#b89b6f] border border-[#b89b6f]/25 group-hover:scale-105 transition-transform shrink-0">
                       <Mail className="w-5 h-5" />
                     </div>
                     <div className="truncate">
                       <div className="text-[11px] font-mono text-neutral-500 uppercase">Email</div>
-                      <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e5b842] transition-colors truncate">
+                      <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e2d2b8] transition-colors truncate">
                         {personal.socialLinks.emailRaw}
                       </div>
                     </div>
@@ -163,14 +163,14 @@ export const Contact = () => {
                   href={personal.socialLinks.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center space-x-4 p-4 rounded-xl bg-[#141419] border border-[#22222a] hover:border-[#c59b27]/40 transition-all group"
+                  className="flex items-center space-x-4 p-4 rounded-xl bg-[#060701] border border-[#b89b6f]/25 hover:border-[#b89b6f]/40 transition-all group"
                 >
-                  <div className="p-3 rounded-lg bg-[#181820] text-[#c59b27] border border-[#25252e] group-hover:scale-105 transition-transform shrink-0">
+                  <div className="p-3 rounded-lg bg-[#060701] text-[#b89b6f] border border-[#b89b6f]/25 group-hover:scale-105 transition-transform shrink-0">
                     <Linkedin className="w-5 h-5" />
                   </div>
                   <div className="min-w-0">
                     <div className="text-[11px] font-mono text-neutral-500 uppercase">LinkedIn</div>
-                    <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e5b842] transition-colors truncate">
+                    <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e2d2b8] transition-colors truncate">
                       Nethravathi D (LinkedIn Profile)
                     </div>
                   </div>
@@ -181,22 +181,22 @@ export const Contact = () => {
                   href={personal.socialLinks.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center space-x-4 p-4 rounded-xl bg-[#141419] border border-[#22222a] hover:border-[#c59b27]/40 transition-all group"
+                  className="flex items-center space-x-4 p-4 rounded-xl bg-[#060701] border border-[#b89b6f]/25 hover:border-[#b89b6f]/40 transition-all group"
                 >
-                  <div className="p-3 rounded-lg bg-[#181820] text-[#c59b27] border border-[#25252e] group-hover:scale-105 transition-transform shrink-0">
+                  <div className="p-3 rounded-lg bg-[#060701] text-[#b89b6f] border border-[#b89b6f]/25 group-hover:scale-105 transition-transform shrink-0">
                     <Github className="w-5 h-5" />
                   </div>
                   <div className="min-w-0">
                     <div className="text-[11px] font-mono text-neutral-500 uppercase">GitHub</div>
-                    <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e5b842] transition-colors truncate">
+                    <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e2d2b8] transition-colors truncate">
                       Nethravathi D (GitHub Repositories)
                     </div>
                   </div>
                 </a>
 
                 {/* Location Card */}
-                <div className="flex items-center space-x-4 p-4 rounded-xl bg-[#141419] border border-[#22222a]">
-                  <div className="p-3 rounded-lg bg-[#181820] text-[#c59b27] border border-[#25252e] shrink-0">
+                <div className="flex items-center space-x-4 p-4 rounded-xl bg-[#060701] border border-[#b89b6f]/25">
+                  <div className="p-3 rounded-lg bg-[#060701] text-[#b89b6f] border border-[#b89b6f]/25 shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div className="min-w-0">
@@ -213,7 +213,7 @@ export const Contact = () => {
 
           {/* Right Column: Contact Form */}
           <div className="lg:col-span-7">
-            <div className="glass-card rounded-3xl p-8 sm:p-10 border border-[#1f1f26] bg-[#0c0c0f]">
+            <div className="glass-card rounded-3xl p-8 sm:p-10 border border-[#b89b6f]/20 bg-[#060701]">
               <div className="flex items-center justify-between mb-6">
                 <h3 className="text-2xl font-serif-display font-normal text-white">
                   Send a Message
@@ -253,7 +253,7 @@ export const Contact = () => {
                       <button
                         type="button"
                         onClick={handleDirectEmailDraft}
-                        className="inline-flex items-center space-x-1.5 text-xs font-semibold text-[#e5b842] hover:underline"
+                        className="inline-flex items-center space-x-1.5 text-xs font-semibold text-[#e2d2b8] hover:underline"
                       >
                         <span>Open pre-filled draft in your Email app</span>
                         <ExternalLink className="w-3.5 h-3.5" />
@@ -276,7 +276,7 @@ export const Contact = () => {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="e.g. Alex Smith"
-                    className="w-full px-4 py-3.5 rounded-xl bg-[#141419] border border-[#22222a] text-white placeholder-neutral-600 focus:outline-none focus:border-[#c59b27] focus:ring-1 focus:ring-[#c59b27] transition-all text-sm"
+                    className="w-full px-4 py-3.5 rounded-xl bg-[#060701] border border-[#b89b6f]/25 text-white placeholder-neutral-600 focus:outline-none focus:border-[#b89b6f] focus:ring-1 focus:ring-[#b89b6f] transition-all text-sm"
                   />
                 </div>
 
@@ -292,7 +292,7 @@ export const Contact = () => {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="e.g. alex@example.com"
-                    className="w-full px-4 py-3.5 rounded-xl bg-[#141419] border border-[#22222a] text-white placeholder-neutral-600 focus:outline-none focus:border-[#c59b27] focus:ring-1 focus:ring-[#c59b27] transition-all text-sm"
+                    className="w-full px-4 py-3.5 rounded-xl bg-[#060701] border border-[#b89b6f]/25 text-white placeholder-neutral-600 focus:outline-none focus:border-[#b89b6f] focus:ring-1 focus:ring-[#b89b6f] transition-all text-sm"
                   />
                 </div>
 
@@ -308,7 +308,7 @@ export const Contact = () => {
                     value={formData.message}
                     onChange={handleChange}
                     placeholder="Share internship details, placement inquiries, or project collaboration messages..."
-                    className="w-full px-4 py-3.5 rounded-xl bg-[#141419] border border-[#22222a] text-white placeholder-neutral-600 focus:outline-none focus:border-[#c59b27] focus:ring-1 focus:ring-[#c59b27] transition-all text-sm resize-none"
+                    className="w-full px-4 py-3.5 rounded-xl bg-[#060701] border border-[#b89b6f]/25 text-white placeholder-neutral-600 focus:outline-none focus:border-[#b89b6f] focus:ring-1 focus:ring-[#b89b6f] transition-all text-sm resize-none"
                   ></textarea>
                 </div>
 
@@ -316,7 +316,7 @@ export const Contact = () => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-4 rounded-xl font-semibold text-xs tracking-wider uppercase bg-[#c59b27] hover:bg-[#e5b842] text-black shadow-lg shadow-[#c59b27]/20 transition-all flex items-center justify-center space-x-2 disabled:opacity-50 cursor-pointer"
+                    className="w-full py-4 rounded-xl font-semibold text-xs tracking-wider uppercase bg-[#b89b6f] hover:bg-[#e2d2b8] text-[#060701] shadow-lg shadow-[#b89b6f]/20 transition-all flex items-center justify-center space-x-2 disabled:opacity-50 cursor-pointer"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center space-x-2">
@@ -335,7 +335,7 @@ export const Contact = () => {
                     <button
                       type="button"
                       onClick={handleDirectEmailDraft}
-                      className="text-xs text-neutral-400 hover:text-[#e5b842] transition-colors flex items-center space-x-1.5 py-1"
+                      className="text-xs text-neutral-400 hover:text-[#e2d2b8] transition-colors flex items-center space-x-1.5 py-1"
                     >
                       <Mail className="w-3.5 h-3.5" />
                       <span>Or click to open draft directly in your Email app</span>

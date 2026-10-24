@@ -76,7 +76,7 @@ export const Navbar = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'glass-nav py-3.5 shadow-xl shadow-black/50 border-b border-[#1f1f26]' : 'bg-transparent py-5'
+        scrolled ? 'glass-nav py-3.5 shadow-xl shadow-black/60 border-b border-[#b89b6f]/20' : 'bg-transparent py-5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -91,11 +91,11 @@ export const Navbar = () => {
             <img
               src={portfolioData.personal.profileImage}
               alt={portfolioData.personal.name}
-              className="w-8 h-8 rounded-full border border-[#c59b27] object-cover object-top shadow-md group-hover:scale-105 transition-transform"
+              className="w-8 h-8 rounded-full border border-[#b89b6f] object-cover object-top shadow-md group-hover:scale-105 transition-transform"
             />
-            <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-500 border border-black animate-pulse" />
+            <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-[#b89b6f] border border-black animate-pulse" />
           </div>
-          <span className="text-[#f4f4f6] font-serif-display font-semibold text-lg sm:text-xl tracking-tight group-hover:text-[#e5b842] transition-colors whitespace-nowrap">
+          <span className="text-[#e2d2b8] font-serif-display font-semibold text-lg sm:text-xl tracking-tight group-hover:text-[#b89b6f] transition-colors whitespace-nowrap">
             {portfolioData.personal.name}
           </span>
         </a>
@@ -110,14 +110,14 @@ export const Navbar = () => {
                 href={item.href}
                 onClick={(e) => scrollToSection(e, item.href)}
                 className={`relative px-2.5 xl:px-3.5 py-2 text-[11px] xl:text-xs font-semibold tracking-[0.12em] transition-colors whitespace-nowrap ${
-                  isActive ? 'text-[#e5b842]' : 'text-neutral-400 hover:text-white'
+                  isActive ? 'text-[#e2d2b8] font-bold' : 'text-[#a89f91] hover:text-[#e2d2b8]'
                 }`}
               >
                 {item.name}
                 {isActive && (
                   <motion.div
                     layoutId="activeNavIndicator"
-                    className="absolute bottom-0 left-2.5 right-2.5 h-[2px] bg-[#c59b27] rounded-full"
+                    className="absolute bottom-0 left-2.5 right-2.5 h-[2px] bg-[#b89b6f] rounded-full"
                     transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -126,11 +126,11 @@ export const Navbar = () => {
           })}
         </nav>
 
-        {/* Right Corner: Live Time & Resume Button (Matching Photo 2 "• Dubai 20:17") */}
+        {/* Right Corner: Live Time & Resume Button */}
         <div className="hidden sm:flex items-center space-x-5">
           {timeString && (
-            <div className="flex items-center space-x-2 text-[11px] font-mono text-neutral-400 tracking-wider">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
+            <div className="flex items-center space-x-2 text-[11px] font-mono text-[#a89f91] tracking-wider">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#b89b6f] animate-ping" />
               <span>Bengaluru {timeString}</span>
             </div>
           )}
@@ -139,7 +139,7 @@ export const Navbar = () => {
             href={portfolioData.personal.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center space-x-2 px-4 py-2 rounded-lg text-xs font-semibold tracking-wider uppercase bg-[#16161c] text-[#e5b842] border border-[#c59b27]/40 hover:bg-[#c59b27] hover:text-black transition-all shadow-md"
+            className="inline-flex items-center space-x-2 px-4 py-2 rounded-lg text-xs font-semibold tracking-wider uppercase bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/40 hover:bg-[#b89b6f] hover:text-[#060701] transition-all shadow-md"
           >
             <FileText className="w-3.5 h-3.5" />
             <span>Resume</span>
@@ -156,10 +156,10 @@ export const Navbar = () => {
 
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-lg text-neutral-300 hover:text-white hover:bg-neutral-800 focus:outline-none transition-colors"
+            className="p-2 rounded-lg text-[#e2d2b8] hover:text-[#b89b6f] hover:bg-[#060701] focus:outline-none transition-colors"
             aria-label="Toggle Navigation Menu"
           >
-            {mobileMenuOpen ? <X className="w-6 h-6 text-[#c59b27]" /> : <Menu className="w-6 h-6" />}
+            {mobileMenuOpen ? <X className="w-6 h-6 text-[#b89b6f]" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
@@ -172,7 +172,7 @@ export const Navbar = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: 'easeInOut' }}
-            className="lg:hidden glass-nav border-t border-[#1f1f26] px-4 pt-3 pb-6 space-y-2 mt-3 overflow-hidden shadow-2xl"
+            className="lg:hidden glass-nav border-t border-[#b89b6f]/20 px-4 pt-3 pb-6 space-y-2 mt-3 overflow-hidden shadow-2xl"
           >
             {navItems.map((item) => {
               const isActive = activeSection === item.href.substring(1);
@@ -183,22 +183,22 @@ export const Navbar = () => {
                   onClick={(e) => scrollToSection(e, item.href)}
                   className={`flex items-center justify-between px-4 py-3 rounded-xl text-sm font-semibold tracking-wider transition-colors ${
                     isActive
-                      ? 'bg-[#c59b27]/10 text-[#e5b842] border border-[#c59b27]/30'
-                      : 'text-neutral-300 hover:bg-neutral-900 hover:text-white'
+                      ? 'bg-[#b89b6f]/15 text-[#e2d2b8] border border-[#b89b6f]/30 font-bold'
+                      : 'text-[#dcd3c4] hover:bg-[#060701] hover:text-[#e2d2b8]'
                   }`}
                 >
                   <span>{item.name}</span>
-                  <ChevronRight className={`w-4 h-4 ${isActive ? 'text-[#c59b27]' : 'text-neutral-600'}`} />
+                  <ChevronRight className={`w-4 h-4 ${isActive ? 'text-[#b89b6f]' : 'text-[#a89f91]'}`} />
                 </a>
               );
             })}
 
-            <div className="pt-4 border-t border-[#1f1f26]">
+            <div className="pt-4 border-t border-[#b89b6f]/20">
               <a
                 href={portfolioData.personal.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center space-x-2 py-3 rounded-xl font-semibold text-xs tracking-wider uppercase bg-[#c59b27] text-black shadow-lg"
+                className="w-full flex items-center justify-center space-x-2 py-3 rounded-xl font-semibold text-xs tracking-wider uppercase bg-[#b89b6f] hover:bg-[#e2d2b8] text-[#060701] shadow-lg transition-colors"
               >
                 <FileText className="w-4 h-4" />
                 <span>View Full Resume</span>

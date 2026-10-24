@@ -8,44 +8,44 @@ export const About = () => {
 
   const focusCards = [
     {
-      icon: <GraduationCap className="w-5 h-5 text-[#c59b27]" />,
-      title: "CSE Candidate",
-      desc: "Currently pursuing 4th Year B.E. Computer Science & Engineering at T. John Institute of Technology."
+      icon: <GraduationCap className="w-5 h-5 text-[#b89b6f]" />,
+      title: "B.E. CSE Engineer",
+      desc: "B.E. Computer Science Engineer from T. John Institute of Technology."
     },
     {
-      icon: <Code className="w-5 h-5 text-[#c59b27]" />,
+      icon: <Code className="w-5 h-5 text-[#b89b6f]" />,
       title: "Project Builder",
       desc: "Developing full-stack web applications, campus management portals, and software backend tools."
     },
     {
-      icon: <Brain className="w-5 h-5 text-[#c59b27]" />,
+      icon: <Brain className="w-5 h-5 text-[#b89b6f]" />,
       title: "AI Enthusiast",
       desc: "Exploring Explainable AI (XAI), Retrieval-Augmented Generation (RAG), and intelligent agents."
     },
     {
-      icon: <Rocket className="w-5 h-5 text-[#c59b27]" />,
+      icon: <Rocket className="w-5 h-5 text-[#b89b6f]" />,
       title: "Practical Thinker",
       desc: "Driven by solving real-world challenges through clean code, algorithms, and modern frameworks."
     }
   ];
 
   return (
-    <section id="about" className="py-24 relative bg-[#08080a]">
+    <section id="about" className="py-24 relative bg-[#0B0D06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="mb-16 space-y-4">
           <div className="flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#c59b27]" />
-            <span className="text-xs font-semibold tracking-[0.25em] text-[#c59b27] uppercase">
+            <span className="w-8 h-[1px] bg-[#b89b6f]" />
+            <span className="text-xs font-semibold tracking-[0.25em] text-[#b89b6f] uppercase">
               ABOUT NETHRAVATHI
             </span>
           </div>
 
-          <h2 className="text-4xl sm:text-6xl font-serif-display font-normal text-white leading-tight">
-            Engineering student & <span className="italic text-[#c59b27] font-normal">technical explorer</span>.
+          <h2 className="text-4xl sm:text-6xl font-serif-display font-normal text-[#f4ecdf] leading-tight">
+            Engineering student & <span className="italic text-[#b89b6f] font-normal">technical explorer</span>.
           </h2>
-          <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
+          <p className="text-[#a89f91] text-base sm:text-lg max-w-2xl">
             Dedicated to learning, building, and exploring practical technology solutions.
           </p>
         </div>
@@ -59,68 +59,68 @@ export const About = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-4 glass-card rounded-2xl p-6 border border-[#c59b27]/30 bg-[#0c0c0f] flex flex-col justify-between items-center text-center relative overflow-hidden group"
+            className="lg:col-span-4 glass-card rounded-2xl p-6 border border-[#b89b6f]/30 bg-[#060701] flex flex-col justify-between items-center text-center relative overflow-hidden group shadow-2xl"
           >
             {/* Background Lighting */}
-            <div className="absolute -top-12 -left-12 w-40 h-40 bg-[#c59b27]/10 rounded-full blur-2xl pointer-events-none" />
-            <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-[#e5b842]/10 rounded-full blur-2xl pointer-events-none" />
+            <div className="absolute -top-12 -left-12 w-40 h-40 bg-[#b89b6f]/10 rounded-full blur-2xl pointer-events-none" />
+            <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-[#e2d2b8]/10 rounded-full blur-2xl pointer-events-none" />
 
             <div className="w-full flex flex-col items-center space-y-5">
               {/* Photo Frame */}
               <div className="relative group/photo mt-2">
-                <div className="absolute -inset-1 bg-gradient-to-r from-[#c59b27] to-[#e5b842] rounded-2xl blur opacity-50 group-hover/photo:opacity-100 transition duration-300 animate-pulse-glow" />
-                <div className="relative w-48 h-60 rounded-xl overflow-hidden border-2 border-[#c59b27]/80 shadow-2xl bg-black">
+                <div className="absolute -inset-1 bg-gradient-to-r from-[#b89b6f] to-[#e2d2b8] rounded-2xl blur opacity-50 group-hover/photo:opacity-100 transition duration-300 animate-pulse-glow" />
+                <div className="relative w-48 h-60 rounded-xl overflow-hidden border-2 border-[#b89b6f]/80 shadow-2xl bg-[#060701]">
                   <img
                     src={personal.profileImage}
                     alt={personal.name}
                     className="w-full h-full object-cover object-top transform group-hover/photo:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#060701]/80 via-transparent to-transparent" />
                 </div>
               </div>
 
               {/* Identity & Status Details */}
               <div className="space-y-2 w-full">
-                <h3 className="text-xl font-serif-display font-semibold text-white tracking-wide">
+                <h3 className="text-xl font-serif-display font-semibold text-[#f4ecdf] tracking-wide">
                   {personal.name}
                 </h3>
-                <p className="text-xs font-mono text-[#e5b842] tracking-wider uppercase">
+                <p className="text-xs font-mono text-[#e2d2b8] tracking-wider uppercase">
                   {personal.currentStatus}
                 </p>
-                <div className="flex items-center justify-center space-x-2 text-xs text-neutral-400">
-                  <MapPin className="w-3.5 h-3.5 text-[#c59b27]" />
+                <div className="flex items-center justify-center space-x-2 text-xs text-[#a89f91]">
+                  <MapPin className="w-3.5 h-3.5 text-[#b89b6f]" />
                   <span>Bengaluru, Karnataka, India</span>
                 </div>
               </div>
 
               {/* Stats / Badges pill list */}
-              <div className="w-full pt-4 border-t border-[#1f1f26] grid grid-cols-2 gap-2 text-left">
-                <div className="p-2.5 rounded-lg bg-[#141419] border border-[#22222a]">
-                  <span className="text-[10px] font-mono text-neutral-500 block uppercase">Degree</span>
-                  <span className="text-xs font-semibold text-white">B.E. CSE</span>
+              <div className="w-full pt-4 border-t border-[#b89b6f]/20 grid grid-cols-2 gap-2 text-left">
+                <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
+                  <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Degree</span>
+                  <span className="text-xs font-semibold text-[#f4ecdf]">B.E. CSE</span>
                 </div>
-                <div className="p-2.5 rounded-lg bg-[#141419] border border-[#22222a]">
-                  <span className="text-[10px] font-mono text-neutral-500 block uppercase">Graduation</span>
-                  <span className="text-xs font-semibold text-[#e5b842]">2026 Batch</span>
+                <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
+                  <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Graduation</span>
+                  <span className="text-xs font-semibold text-[#e2d2b8]">2027 Batch</span>
                 </div>
-                <div className="p-2.5 rounded-lg bg-[#141419] border border-[#22222a]">
-                  <span className="text-[10px] font-mono text-neutral-500 block uppercase">Focus</span>
-                  <span className="text-xs font-semibold text-white">AI/ML & Web</span>
+                <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
+                  <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Focus</span>
+                  <span className="text-xs font-semibold text-[#f4ecdf]">AI/ML & Web</span>
                 </div>
-                <div className="p-2.5 rounded-lg bg-[#141419] border border-[#22222a]">
-                  <span className="text-[10px] font-mono text-neutral-500 block uppercase">Hackathon</span>
-                  <span className="text-xs font-semibold text-[#e5b842]">4th Rank</span>
+                <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
+                  <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Hackathon</span>
+                  <span className="text-xs font-semibold text-[#e2d2b8]">4th Rank</span>
                 </div>
               </div>
             </div>
 
             {/* Quick Links */}
-            <div className="w-full pt-5 mt-4 border-t border-[#1f1f26] flex items-center justify-center space-x-3">
+            <div className="w-full pt-5 mt-4 border-t border-[#b89b6f]/20 flex items-center justify-center space-x-3">
               <a
                 href={personal.socialLinks.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-[#141419] border border-[#22222a] text-neutral-400 hover:text-[#e5b842] hover:border-[#c59b27]/60 transition-all"
+                className="p-2 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20 text-[#a89f91] hover:text-[#e2d2b8] hover:border-[#b89b6f]/60 transition-all"
                 title="GitHub Profile"
               >
                 <Github className="w-4 h-4" />
@@ -129,14 +129,14 @@ export const About = () => {
                 href={personal.socialLinks.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-[#141419] border border-[#22222a] text-neutral-400 hover:text-[#e5b842] hover:border-[#c59b27]/60 transition-all"
+                className="p-2 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20 text-[#a89f91] hover:text-[#e2d2b8] hover:border-[#b89b6f]/60 transition-all"
                 title="LinkedIn Profile"
               >
                 <Linkedin className="w-4 h-4" />
               </a>
               <a
                 href={personal.socialLinks.email}
-                className="p-2 rounded-lg bg-[#141419] border border-[#22222a] text-neutral-400 hover:text-[#e5b842] hover:border-[#c59b27]/60 transition-all"
+                className="p-2 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20 text-[#a89f91] hover:text-[#e2d2b8] hover:border-[#b89b6f]/60 transition-all"
                 title="Email Nethravathi"
               >
                 <Mail className="w-4 h-4" />
@@ -153,20 +153,20 @@ export const About = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="glass-card rounded-2xl p-6 sm:p-8 border border-[#1f1f26] bg-[#0c0c0f] space-y-6"
+              className="glass-card rounded-2xl p-6 sm:p-8 border border-[#b89b6f]/20 bg-[#060701] space-y-6 shadow-xl"
             >
-              <h3 className="text-2xl font-serif-display font-normal text-white flex items-center gap-2">
+              <h3 className="text-2xl font-serif-display font-normal text-[#f4ecdf] flex items-center gap-2">
                 <span>Building Foundations for the Future</span>
               </h3>
               
               {personal.bioParagraphs.map((paragraph, index) => (
-                <p key={index} className="text-neutral-300 leading-relaxed text-base">
+                <p key={index} className="text-[#dcd3c4] leading-relaxed text-base">
                   {paragraph}
                 </p>
               ))}
 
-              <div className="pt-6 border-t border-[#1f1f26]">
-                <h4 className="text-xs font-bold text-[#c59b27] tracking-[0.2em] uppercase mb-4">
+              <div className="pt-6 border-t border-[#b89b6f]/20">
+                <h4 className="text-xs font-bold text-[#b89b6f] tracking-[0.2em] uppercase mb-4">
                   Core Engineering Focus Areas
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -178,8 +178,8 @@ export const About = () => {
                     "Algorithmic Problem Solving",
                     "Software Quality & Testing"
                   ].map((interest, i) => (
-                    <div key={i} className="flex items-center space-x-2.5 text-sm text-neutral-300">
-                      <CheckCircle2 className="w-4 h-4 text-[#c59b27] shrink-0" />
+                    <div key={i} className="flex items-center space-x-2.5 text-sm text-[#dcd3c4]">
+                      <CheckCircle2 className="w-4 h-4 text-[#b89b6f] shrink-0" />
                       <span>{interest}</span>
                     </div>
                   ))}
@@ -196,16 +196,16 @@ export const About = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: idx * 0.1 }}
-                  className="glass-card rounded-xl p-5 border border-[#1f1f26] bg-[#0c0c0f] hover:border-[#c59b27]/40 transition-all group flex items-start space-x-4"
+                  className="glass-card rounded-xl p-5 border border-[#b89b6f]/20 bg-[#060701] hover:border-[#b89b6f]/50 transition-all group flex items-start space-x-4 shadow-lg"
                 >
-                  <div className="p-3 rounded-lg bg-[#141419] border border-[#22222a] shrink-0 group-hover:scale-105 transition-transform">
+                  <div className="p-3 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20 shrink-0 group-hover:scale-105 transition-transform">
                     {card.icon}
                   </div>
                   <div>
-                    <h4 className="text-base font-semibold text-white group-hover:text-[#e5b842] transition-colors">
+                    <h4 className="text-base font-semibold text-[#f4ecdf] group-hover:text-[#e2d2b8] transition-colors">
                       {card.title}
                     </h4>
-                    <p className="text-xs text-neutral-400 mt-1 leading-relaxed">
+                    <p className="text-xs text-[#a89f91] mt-1 leading-relaxed">
                       {card.desc}
                     </p>
                   </div>

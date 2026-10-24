@@ -37,14 +37,14 @@ export const AiPlayground = () => {
         {/* Section Header */}
         <div className="mb-16 space-y-4">
           <div className="flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#c59b27]" />
-            <span className="text-xs font-semibold tracking-[0.25em] text-[#c59b27] uppercase">
+            <span className="w-8 h-[1px] bg-[#b89b6f]" />
+            <span className="text-xs font-semibold tracking-[0.25em] text-[#b89b6f] uppercase">
               INTERACTIVE AI PLAYGROUND
             </span>
           </div>
 
           <h2 className="text-4xl sm:text-6xl font-serif-display font-normal text-white leading-tight">
-            Test my <span className="italic text-[#c59b27] font-normal">Agentic AI & RAG</span> engine.
+            Test my <span className="italic text-[#b89b6f] font-normal">Agentic AI & RAG</span> engine.
           </h2>
           <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
             Interact with a simulated RAG Assistant grounded in Nethravathi's professional resume.
@@ -56,8 +56,8 @@ export const AiPlayground = () => {
           
           {/* Left Column: Sample Queries */}
           <div className="lg:col-span-5">
-            <div className="glass-card rounded-2xl p-6 sm:p-8 border border-[#1f1f26] bg-[#0c0c0f] space-y-5 h-full flex flex-col justify-between">
-              <div className="flex items-center space-x-2 text-xs font-bold text-[#c59b27] uppercase tracking-wider">
+            <div className="glass-card rounded-2xl p-6 sm:p-8 border border-[#b89b6f]/20 bg-[#060701] space-y-5 h-full flex flex-col justify-between">
+              <div className="flex items-center space-x-2 text-xs font-bold text-[#b89b6f] uppercase tracking-wider">
                 <Sparkles className="w-4 h-4" />
                 <span>Select a Sample RAG Prompt:</span>
               </div>
@@ -69,11 +69,11 @@ export const AiPlayground = () => {
                     onClick={() => handleQuestionSelect(idx)}
                     className={`w-full text-left p-3.5 sm:p-4 rounded-xl text-xs sm:text-sm transition-all flex items-start space-x-3 ${
                       selectedIdx === idx
-                        ? 'bg-[#c59b27]/15 text-[#e5b842] border border-[#c59b27]/40 shadow-md font-medium'
-                        : 'bg-[#141419] text-neutral-300 border border-[#22222a] hover:border-[#c59b27]/30 hover:text-white'
+                        ? 'bg-[#b89b6f]/15 text-[#e2d2b8] border border-[#b89b6f]/40 shadow-md font-medium'
+                        : 'bg-[#060701] text-neutral-300 border border-[#b89b6f]/25 hover:border-[#b89b6f]/30 hover:text-white'
                     }`}
                   >
-                    <MessageSquare className="w-4 h-4 shrink-0 mt-0.5 text-[#c59b27]" />
+                    <MessageSquare className="w-4 h-4 shrink-0 mt-0.5 text-[#b89b6f]" />
                     <span>{item.q}</span>
                   </button>
                 ))}
@@ -82,7 +82,7 @@ export const AiPlayground = () => {
           </div>
 
           {/* Right Column: Simulated Chat Window */}
-          <div className="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 border border-[#1f1f26] bg-[#0c0c0f] flex flex-col justify-between shadow-2xl">
+          <div className="lg:col-span-7 glass-card rounded-2xl p-6 sm:p-8 border border-[#b89b6f]/20 bg-[#060701] flex flex-col justify-between shadow-2xl">
             
             {/* Terminal Top Bar */}
             <div>
@@ -92,7 +92,7 @@ export const AiPlayground = () => {
                   <span className="w-3 h-3 rounded-full bg-yellow-500/80" />
                   <span className="w-3 h-3 rounded-full bg-green-500/80" />
                   <span className="text-xs font-mono text-neutral-400 ml-2 flex items-center gap-1.5">
-                    <Terminal className="w-3.5 h-3.5 text-[#c59b27]" />
+                    <Terminal className="w-3.5 h-3.5 text-[#b89b6f]" />
                     rag-agent-v1.0.py
                   </span>
                 </div>
@@ -105,12 +105,12 @@ export const AiPlayground = () => {
               <div className="space-y-4 mb-6">
                 <div className="p-3.5 rounded-xl bg-[#14141a] border border-[#22222d] text-xs text-neutral-300 font-mono flex items-center justify-between">
                   <span className="text-neutral-400">Selected Prompt:</span>
-                  <span className="text-[#e5b842] font-medium">{aiPlayground.sampleQuestions[selectedIdx].q}</span>
+                  <span className="text-[#e2d2b8] font-medium">{aiPlayground.sampleQuestions[selectedIdx].q}</span>
                 </div>
 
                 <div className="p-5 rounded-xl bg-[#09090c] border border-[#1d1d26] text-xs leading-relaxed text-neutral-200 min-h-[140px] flex items-center">
                   {isThinking ? (
-                    <div className="flex items-center space-x-2 text-[#c59b27] font-mono">
+                    <div className="flex items-center space-x-2 text-[#b89b6f] font-mono">
                       <span className="animate-spin text-base">⚙</span>
                       <span>Retrieving vector embeddings & synthesizing answer...</span>
                     </div>
@@ -130,11 +130,11 @@ export const AiPlayground = () => {
                 value={customQuery}
                 onChange={(e) => setCustomQuery(e.target.value)}
                 placeholder="Ask custom question about Nethravathi's experience..."
-                className="w-full bg-[#121217] border border-[#22222e] rounded-xl px-4 py-3 text-xs text-white placeholder-neutral-500 focus:outline-none focus:border-[#c59b27] transition-colors pr-12"
+                className="w-full bg-[#060701] border border-[#22222e] rounded-xl px-4 py-3 text-xs text-white placeholder-neutral-500 focus:outline-none focus:border-[#b89b6f] transition-colors pr-12"
               />
               <button
                 type="submit"
-                className="absolute right-2 top-2 p-1.5 rounded-lg bg-[#c59b27] text-black hover:bg-[#e5b842] transition-colors"
+                className="absolute right-2 top-2 p-1.5 rounded-lg bg-[#b89b6f] text-[#060701] hover:bg-[#e2d2b8] transition-colors"
                 title="Send Prompt"
               >
                 <Send className="w-3.5 h-3.5" />

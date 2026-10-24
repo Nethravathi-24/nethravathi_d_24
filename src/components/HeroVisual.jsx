@@ -8,36 +8,36 @@ export const HeroVisual = () => {
 
   return (
     <div className="relative w-full max-w-lg mx-auto aspect-square flex items-center justify-center p-2 sm:p-4">
-      {/* Background gold glow layers */}
-      <div className="absolute inset-0 bg-gradient-to-tr from-[#c59b27]/20 via-[#e5b842]/10 to-transparent rounded-full blur-3xl animate-pulse-glow" />
-      <div className="absolute -inset-4 bg-gradient-to-bl from-amber-600/15 via-[#c59b27]/15 to-transparent rounded-full blur-2xl" />
+      {/* Background champagne glow layers */}
+      <div className="absolute inset-0 bg-gradient-to-tr from-[#b89b6f]/20 via-[#e2d2b8]/10 to-transparent rounded-full blur-3xl animate-pulse-glow" />
+      <div className="absolute -inset-4 bg-gradient-to-bl from-[#b89b6f]/15 via-[#060701]/80 to-transparent rounded-full blur-2xl" />
 
       {/* Main Container Card */}
       <motion.div
         initial={{ opacity: 0, scale: 0.9, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.2 }}
-        className="relative z-10 w-full glass-card rounded-2xl p-4 sm:p-5 border border-[#c59b27]/40 shadow-2xl shadow-black/90 bg-[#0d0d11]/90 backdrop-blur-xl flex flex-col justify-between"
+        className="relative z-10 w-full glass-card rounded-2xl p-4 sm:p-5 border border-[#b89b6f]/30 shadow-2xl shadow-black/95 bg-[#060701]/95 backdrop-blur-xl flex flex-col justify-between"
       >
         {/* Header Bar with View Switcher */}
-        <div className="flex items-center justify-between pb-3 border-b border-[#1f1f26] mb-4">
+        <div className="flex items-center justify-between pb-3 border-b border-[#b89b6f]/20 mb-4">
           <div className="flex items-center space-x-2">
-            <span className="w-3 h-3 rounded-full bg-rose-500/80 inline-block" />
-            <span className="w-3 h-3 rounded-full bg-amber-500/80 inline-block" />
-            <span className="w-3 h-3 rounded-full bg-emerald-500/80 inline-block" />
-            <span className="ml-1.5 text-xs font-mono text-neutral-400 hidden sm:inline">
+            <span className="w-3 h-3 rounded-full bg-[#b89b6f]/50 inline-block" />
+            <span className="w-3 h-3 rounded-full bg-[#e2d2b8]/60 inline-block" />
+            <span className="w-3 h-3 rounded-full bg-[#b89b6f] inline-block" />
+            <span className="ml-1.5 text-xs font-mono text-[#a89f91] hidden sm:inline">
               {activeTab === 'photo' ? 'nethravathi.profile' : 'nethravathi.config.ts'}
             </span>
           </div>
 
           {/* Tab Toggle Controls */}
-          <div className="flex items-center bg-[#141419] p-1 rounded-lg border border-[#22222a]">
+          <div className="flex items-center bg-[#0B0D06] p-1 rounded-lg border border-[#b89b6f]/20">
             <button
               onClick={() => setActiveTab('photo')}
               className={`flex items-center space-x-1.5 px-3 py-1 rounded-md text-xs font-semibold tracking-wide transition-all ${
                 activeTab === 'photo'
-                  ? 'bg-[#c59b27] text-black shadow-md'
-                  : 'text-neutral-400 hover:text-white'
+                  ? 'bg-[#b89b6f] text-[#060701] font-bold shadow-md'
+                  : 'text-[#a89f91] hover:text-[#e2d2b8]'
               }`}
             >
               <User className="w-3.5 h-3.5" />
@@ -47,8 +47,8 @@ export const HeroVisual = () => {
               onClick={() => setActiveTab('code')}
               className={`flex items-center space-x-1.5 px-3 py-1 rounded-md text-xs font-semibold tracking-wide transition-all ${
                 activeTab === 'code'
-                  ? 'bg-[#c59b27] text-black shadow-md'
-                  : 'text-neutral-400 hover:text-white'
+                  ? 'bg-[#b89b6f] text-[#060701] font-bold shadow-md'
+                  : 'text-[#a89f91] hover:text-[#e2d2b8]'
               }`}
             >
               <Code className="w-3.5 h-3.5" />
@@ -69,34 +69,34 @@ export const HeroVisual = () => {
                 transition={{ duration: 0.3 }}
                 className="w-full flex flex-col items-center text-center space-y-4 py-2"
               >
-                {/* Photo Frame with Halo Light */}
+                {/* Photo Frame with Champagne Halo Light */}
                 <div className="relative group">
-                  <div className="absolute -inset-1.5 bg-gradient-to-r from-[#c59b27] via-[#e5b842] to-amber-500 rounded-2xl blur opacity-75 group-hover:opacity-100 transition duration-500 group-hover:duration-200 animate-pulse-glow" />
-                  <div className="relative w-44 h-52 sm:w-48 sm:h-56 rounded-xl overflow-hidden border-2 border-[#c59b27] shadow-2xl bg-black">
+                  <div className="absolute -inset-1.5 bg-gradient-to-r from-[#b89b6f] via-[#e2d2b8] to-[#b89b6f] rounded-2xl blur opacity-70 group-hover:opacity-100 transition duration-500 animate-pulse-glow" />
+                  <div className="relative w-44 h-52 sm:w-48 sm:h-56 rounded-xl overflow-hidden border-2 border-[#b89b6f] shadow-2xl bg-[#060701]">
                     <img
                       src={portfolioData.personal.profileImage}
                       alt={portfolioData.personal.name}
                       className="w-full h-full object-cover object-top transform group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#060701]/90 via-transparent to-transparent opacity-60" />
                   </div>
 
                   {/* Verification Badge */}
-                  <div className="absolute -bottom-2 -right-2 bg-[#141419] text-[#e5b842] p-1.5 rounded-full border border-[#c59b27] shadow-lg" title="Verified Engineering Student">
-                    <ShieldCheck className="w-5 h-5 text-[#c59b27]" />
+                  <div className="absolute -bottom-2 -right-2 bg-[#060701] text-[#e2d2b8] p-1.5 rounded-full border border-[#b89b6f] shadow-lg" title="Verified Engineering Student">
+                    <ShieldCheck className="w-5 h-5 text-[#b89b6f]" />
                   </div>
                 </div>
 
                 {/* Profile Caption Tag */}
                 <div className="space-y-1">
-                  <h3 className="text-lg font-serif-display font-semibold text-white tracking-wide flex items-center justify-center gap-1.5">
+                  <h3 className="text-lg font-serif-display font-semibold text-[#f4ecdf] tracking-wide flex items-center justify-center gap-1.5">
                     <span>{portfolioData.personal.name}</span>
-                    <Sparkle className="w-4 h-4 text-[#c59b27] fill-[#c59b27]" />
+                    <Sparkle className="w-4 h-4 text-[#b89b6f] fill-[#b89b6f]" />
                   </h3>
-                  <p className="text-xs font-mono text-[#e5b842] uppercase tracking-wider">
+                  <p className="text-xs font-mono text-[#e2d2b8] uppercase tracking-wider">
                     {portfolioData.personal.currentStatus}
                   </p>
-                  <p className="text-xs text-neutral-400">
+                  <p className="text-xs text-[#a89f91]">
                     {portfolioData.personal.college}
                   </p>
                 </div>
@@ -108,38 +108,38 @@ export const HeroVisual = () => {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.3 }}
-                className="w-full font-mono-code text-xs sm:text-sm space-y-2 text-neutral-300 leading-relaxed overflow-x-auto text-left py-2"
+                className="w-full font-mono-code text-xs sm:text-sm space-y-2 text-[#dcd3c4] leading-relaxed overflow-x-auto text-left py-2"
               >
                 <div>
-                  <span className="text-[#c59b27]">const</span>{' '}
-                  <span className="text-[#e5b842]">student</span> = {'{'}
+                  <span className="text-[#b89b6f]">const</span>{' '}
+                  <span className="text-[#e2d2b8]">student</span> = {'{'}
                 </div>
                 <div className="pl-4">
-                  <span className="text-neutral-500">name:</span>{' '}
-                  <span className="text-emerald-400">"Nethravathi D"</span>,
+                  <span className="text-[#a89f91]">name:</span>{' '}
+                  <span className="text-[#e2d2b8]">"Nethravathi D"</span>,
                 </div>
                 <div className="pl-4">
-                  <span className="text-neutral-500">program:</span>{' '}
-                  <span className="text-emerald-400">"B.E. Computer Science"</span>,
+                  <span className="text-[#a89f91]">program:</span>{' '}
+                  <span className="text-[#e2d2b8]">"B.E. Computer Science"</span>,
                 </div>
                 <div className="pl-4">
-                  <span className="text-neutral-500">college:</span>{' '}
-                  <span className="text-emerald-400">"T. John Inst. of Tech"</span>,
+                  <span className="text-[#a89f91]">college:</span>{' '}
+                  <span className="text-[#e2d2b8]">"T. John Inst. of Tech"</span>,
                 </div>
                 <div className="pl-4">
-                  <span className="text-neutral-500">status:</span>{' '}
-                  <span className="text-[#e5b842]">"4th Year B.E. CSE"</span>,
+                  <span className="text-[#a89f91]">status:</span>{' '}
+                  <span className="text-[#b89b6f]">"B.E. Computer Science Engineer"</span>,
                 </div>
                 <div className="pl-4">
-                  <span className="text-neutral-500">focusAreas:</span> [
+                  <span className="text-[#a89f91]">focusAreas:</span> [
                 </div>
-                <div className="pl-8 text-neutral-300">
+                <div className="pl-8 text-[#dcd3c4]">
                   "Full-Stack Dev", "AI/ML Solutions", "RAG & XAI"
                 </div>
                 <div className="pl-4">],</div>
                 <div className="pl-4">
-                  <span className="text-neutral-500">seeking:</span>{' '}
-                  <span className="text-[#e5b842]">"Internships & Placements"</span>
+                  <span className="text-[#a89f91]">seeking:</span>{' '}
+                  <span className="text-[#b89b6f]">"Internships & Placements"</span>
                 </div>
                 <div>{'}'};</div>
               </motion.div>
@@ -148,12 +148,12 @@ export const HeroVisual = () => {
         </div>
 
         {/* Status Line */}
-        <div className="mt-3 pt-3 border-t border-[#1f1f26] flex items-center justify-between text-xs text-neutral-400 font-mono">
-          <div className="flex items-center space-x-1.5 text-emerald-400">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+        <div className="mt-3 pt-3 border-t border-[#b89b6f]/20 flex items-center justify-between text-xs text-[#a89f91] font-mono">
+          <div className="flex items-center space-x-1.5 text-[#e2d2b8]">
+            <span className="w-2 h-2 rounded-full bg-[#b89b6f] animate-ping" />
             <span>Ready for Opportunities</span>
           </div>
-          <span className="text-[#c59b27] font-semibold">CSE 2026</span>
+          <span className="text-[#b89b6f] font-semibold">CSE 2027</span>
         </div>
       </motion.div>
 
@@ -163,7 +163,7 @@ export const HeroVisual = () => {
         transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
         className="absolute -top-3 -right-2 z-20 editorial-pill px-3.5 py-2 rounded-full flex items-center space-x-2 text-xs font-medium shadow-lg"
       >
-        <Cpu className="w-4 h-4 text-[#c59b27]" />
+        <Cpu className="w-4 h-4 text-[#b89b6f]" />
         <span>Explainable AI</span>
       </motion.div>
 
@@ -172,7 +172,7 @@ export const HeroVisual = () => {
         transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
         className="absolute -bottom-4 -left-2 z-20 editorial-pill px-3.5 py-2 rounded-full flex items-center space-x-2 text-xs font-medium shadow-lg"
       >
-        <Code className="w-4 h-4 text-[#c59b27]" />
+        <Code className="w-4 h-4 text-[#b89b6f]" />
         <span>React & Node.js</span>
       </motion.div>
 
@@ -181,7 +181,7 @@ export const HeroVisual = () => {
         transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
         className="absolute bottom-12 -right-4 z-20 editorial-pill px-3.5 py-2 rounded-full flex items-center space-x-2 text-xs font-medium shadow-lg"
       >
-        <Sparkles className="w-4 h-4 text-[#c59b27]" />
+        <Sparkles className="w-4 h-4 text-[#b89b6f]" />
         <span>RAG & LangChain</span>
       </motion.div>
 
@@ -190,7 +190,7 @@ export const HeroVisual = () => {
         transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
         className="absolute top-12 -left-6 z-20 editorial-pill px-3.5 py-2 rounded-full flex items-center space-x-2 text-xs font-medium shadow-lg"
       >
-        <Database className="w-4 h-4 text-[#c59b27]" />
+        <Database className="w-4 h-4 text-[#b89b6f]" />
         <span>K8s & Docker</span>
       </motion.div>
     </div>

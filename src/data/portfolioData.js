@@ -6,20 +6,20 @@
 export const portfolioData = {
   personal: {
     name: "Nethravathi D",
-    role: "Computer Science & Engineering Student",
-    currentStatus: "4th Year B.E. CSE Student",
+    role: "B.E. Computer Science Engineer",
+    currentStatus: "B.E. Computer Science Engineer",
     educationSummary: "B.E. Computer Science & Engineering",
     college: "T. John Institute of Technology",
     tagline: "Building practical software solutions with AI, full-stack development, and modern technologies.",
     
     // Student positioning
     bioParagraphs: [
-      "I am a Computer Science and Engineering student interested in software development, artificial intelligence, full-stack development, and building practical technology solutions.",
+      "I am a Computer Science and Engineering graduate interested in software development, artificial intelligence, full-stack development, and building practical technology solutions.",
       "My academic journey and hands-on projects focus on developing usable web applications, integrating AI capabilities like RAG and Explainable AI, and mastering fundamental software engineering practices."
     ],
 
     highlights: [
-      { id: "1", title: "CSE Student", desc: "4th Year B.E. Candidate" },
+      { id: "1", title: "CSE Engineer", desc: "B.E. Computer Science" },
       { id: "2", title: "Project Builder", desc: "Full-Stack & Web Apps" },
       { id: "3", title: "AI Enthusiast", desc: "RAG, XAI & Prompting" },
       { id: "4", title: "Full-Stack Learner", desc: "React, Node & Python" }
@@ -297,7 +297,7 @@ export const portfolioData = {
     {
       degree: "B.E. Computer Science & Engineering",
       institution: "T. John Institute of Technology",
-      status: "Current: 4th Year B.E. CSE Student",
+      status: "B.E. Computer Science Engineer",
       description: "Building strong foundations in computer science core principles, software design, algorithms, database architectures, and artificial intelligence.",
       coreSubjects: [
         "Data Structures & Algorithms",

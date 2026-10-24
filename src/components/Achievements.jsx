@@ -7,20 +7,20 @@ export const Achievements = () => {
   const { achievements } = portfolioData;
 
   return (
-    <section id="achievements" className="py-24 relative bg-[#08080a]">
+    <section id="achievements" className="py-24 relative bg-[#0B0D06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header matching Photo 2 */}
         <div className="mb-16 space-y-4">
           <div className="flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#c59b27]" />
-            <span className="text-xs font-semibold tracking-[0.25em] text-[#c59b27] uppercase">
+            <span className="w-8 h-[1px] bg-[#b89b6f]" />
+            <span className="text-xs font-semibold tracking-[0.25em] text-[#b89b6f] uppercase">
               HONORS & COMPETITIONS
             </span>
           </div>
 
           <h2 className="text-4xl sm:text-6xl font-serif-display font-normal text-white leading-tight">
-            Achievements & <span className="italic text-[#c59b27] font-normal">hackathons</span>.
+            Achievements & <span className="italic text-[#b89b6f] font-normal">hackathons</span>.
           </h2>
           <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
             Hackathon victories, technical competitions, skill olympics, and residential technology bootcamps.
@@ -36,23 +36,23 @@ export const Achievements = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.12 }}
-              className="glass-card rounded-3xl p-8 border border-[#1f1f26] bg-[#0c0c0f] hover:border-[#c59b27]/40 transition-all flex flex-col justify-between space-y-4 group"
+              className="glass-card rounded-3xl p-8 border border-[#b89b6f]/20 bg-[#060701] hover:border-[#b89b6f]/40 transition-all flex flex-col justify-between space-y-4 group"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="p-3 rounded-xl bg-[#16161c] border border-[#c59b27]/30 text-[#c59b27]">
-                    <Award className="w-6 h-6 text-[#c59b27]" />
+                  <div className="p-3 rounded-xl bg-[#060701] border border-[#b89b6f]/30 text-[#b89b6f]">
+                    <Award className="w-6 h-6 text-[#b89b6f]" />
                   </div>
-                  <span className="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-[#16161c] text-[#e5b842] border border-[#c59b27]/30">
+                  <span className="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30">
                     {item.badge}
                   </span>
                 </div>
 
-                <h3 className="text-xl font-serif-display font-normal text-white group-hover:text-[#e5b842] transition-colors pt-2">
+                <h3 className="text-xl font-serif-display font-normal text-white group-hover:text-[#e2d2b8] transition-colors pt-2">
                   {item.title}
                 </h3>
 
-                <div className="inline-block text-xs font-mono font-semibold text-[#c59b27] bg-[#141419] px-3 py-1 rounded-full border border-[#25252e]">
+                <div className="inline-block text-xs font-mono font-semibold text-[#b89b6f] bg-[#060701] px-3 py-1 rounded-full border border-[#b89b6f]/25">
                   {item.domain}
                 </div>
 
@@ -61,7 +61,7 @@ export const Achievements = () => {
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-[#1f1f26] flex items-center justify-between text-xs text-neutral-400">
+              <div className="pt-4 border-t border-[#b89b6f]/20 flex items-center justify-between text-xs text-neutral-400">
                 <span className="flex items-center space-x-1.5 text-emerald-400 font-mono">
                   <CheckCircle className="w-3.5 h-3.5" />
                   <span>Verified Achievement</span>
@@ -72,7 +72,7 @@ export const Achievements = () => {
                     href={item.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#16161c] text-[#e5b842] border border-[#c59b27]/30 hover:bg-[#c59b27] hover:text-black transition-all"
+                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30 hover:bg-[#b89b6f] hover:text-[#060701] transition-all"
                   >
                     <Linkedin className="w-3.5 h-3.5" />
                     <span>View Post</span>

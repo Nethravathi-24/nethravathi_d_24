@@ -7,20 +7,20 @@ export const Certifications = () => {
   const [selectedCert, setSelectedCert] = useState(null);
 
   return (
-    <section id="certifications" className="py-24 relative bg-[#08080a]">
+    <section id="certifications" className="py-24 relative bg-[#0B0D06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header matching Editorial Theme */}
         <div className="mb-16 space-y-4">
           <div className="flex items-center space-x-3">
-            <span className="w-8 h-[1px] bg-[#c59b27]" />
-            <span className="text-xs font-semibold tracking-[0.25em] text-[#c59b27] uppercase">
+            <span className="w-8 h-[1px] bg-[#b89b6f]" />
+            <span className="text-xs font-semibold tracking-[0.25em] text-[#b89b6f] uppercase">
               CERTIFICATIONS & ACCREDITATIONS
             </span>
           </div>
 
           <h2 className="text-4xl sm:text-6xl font-serif-display font-normal text-white leading-tight">
-            Verified <span className="italic text-[#c59b27] font-normal">certifications</span> & credentials.
+            Verified <span className="italic text-[#b89b6f] font-normal">certifications</span> & credentials.
           </h2>
           <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
             Official certifications, specialized Cloud & AI coursework, and technical training credentials with verified PDF documents.
@@ -36,30 +36,30 @@ export const Certifications = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.08 }}
-              className="glass-card rounded-2xl p-7 border border-[#1f1f26] bg-[#0c0c0f] hover:border-[#c59b27]/40 transition-all flex flex-col justify-between group"
+              className="glass-card rounded-2xl p-7 border border-[#b89b6f]/20 bg-[#060701] hover:border-[#b89b6f]/40 transition-all flex flex-col justify-between group"
             >
               <div>
                 {/* Header Badge & Year */}
                 <div className="flex items-center justify-between gap-2 mb-5">
-                  <span className="px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase bg-[#16161c] text-[#e5b842] border border-[#c59b27]/30">
+                  <span className="px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30">
                     {cert.category}
                   </span>
-                  <div className="flex items-center space-x-1.5 text-xs font-mono text-neutral-400 bg-[#141419] px-2.5 py-1 rounded-full border border-[#22222a]">
-                    <Calendar className="w-3.5 h-3.5 text-[#c59b27]" />
+                  <div className="flex items-center space-x-1.5 text-xs font-mono text-neutral-400 bg-[#060701] px-2.5 py-1 rounded-full border border-[#b89b6f]/25">
+                    <Calendar className="w-3.5 h-3.5 text-[#b89b6f]" />
                     <span>{cert.date || cert.year}</span>
                   </div>
                 </div>
 
                 {/* Organization Icon & Name */}
                 <div className="flex items-start space-x-3 mb-4">
-                  <div className="p-2.5 rounded-xl bg-[#16161c] border border-[#c59b27]/30 text-[#c59b27] shrink-0 group-hover:scale-105 transition-transform">
+                  <div className="p-2.5 rounded-xl bg-[#060701] border border-[#b89b6f]/30 text-[#b89b6f] shrink-0 group-hover:scale-105 transition-transform">
                     <Award className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-serif-display font-normal text-white group-hover:text-[#e5b842] transition-colors leading-snug">
+                    <h3 className="text-xl font-serif-display font-normal text-white group-hover:text-[#e2d2b8] transition-colors leading-snug">
                       {cert.name}
                     </h3>
-                    <div className="flex items-center space-x-1.5 text-xs text-[#c59b27] font-semibold mt-1 uppercase tracking-wider">
+                    <div className="flex items-center space-x-1.5 text-xs text-[#b89b6f] font-semibold mt-1 uppercase tracking-wider">
                       <Building2 className="w-3.5 h-3.5" />
                       <span>{cert.issuer}</span>
                     </div>
@@ -73,7 +73,7 @@ export const Certifications = () => {
               </div>
 
               {/* Action Footer */}
-              <div className="pt-4 border-t border-[#1f1f26] flex items-center justify-between gap-2">
+              <div className="pt-4 border-t border-[#b89b6f]/20 flex items-center justify-between gap-2">
                 <span className="flex items-center space-x-1.5 text-xs font-mono text-emerald-400 shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   <span>Verified PDF</span>
@@ -82,7 +82,7 @@ export const Certifications = () => {
                 <div className="flex items-center space-x-2">
                   <button
                     onClick={() => setSelectedCert(cert)}
-                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#141419] text-[#e5b842] border border-[#c59b27]/40 hover:bg-[#c59b27] hover:text-black transition-all"
+                    className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/40 hover:bg-[#b89b6f] hover:text-[#060701] transition-all"
                   >
                     <Eye className="w-3.5 h-3.5" />
                     <span>Preview</span>
@@ -93,10 +93,10 @@ export const Certifications = () => {
                       href={cert.certificateFile}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#181820] text-neutral-300 border border-[#22222a] hover:border-[#c59b27]/60 hover:text-white transition-all"
+                      className="inline-flex items-center space-x-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#060701] text-neutral-300 border border-[#b89b6f]/25 hover:border-[#b89b6f]/60 hover:text-white transition-all"
                       title="Open Official PDF Certificate"
                     >
-                      <ExternalLink className="w-3.5 h-3.5 text-[#c59b27]" />
+                      <ExternalLink className="w-3.5 h-3.5 text-[#b89b6f]" />
                     </a>
                   )}
                 </div>
@@ -121,25 +121,25 @@ export const Certifications = () => {
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
-              className="glass-card rounded-3xl max-w-2xl w-full p-6 sm:p-8 border border-[#c59b27]/40 bg-[#0d0d12] shadow-2xl relative space-y-6 my-8"
+              className="glass-card rounded-3xl max-w-2xl w-full p-6 sm:p-8 border border-[#b89b6f]/40 bg-[#0d0d12] shadow-2xl relative space-y-6 my-8"
               onClick={(e) => e.stopPropagation()}
             >
               {/* Close Button */}
               <button
                 onClick={() => setSelectedCert(null)}
-                className="absolute top-4 right-4 p-2 rounded-full bg-[#141419] text-neutral-400 hover:text-white border border-[#22222a] transition-colors"
+                className="absolute top-4 right-4 p-2 rounded-full bg-[#060701] text-neutral-400 hover:text-white border border-[#b89b6f]/25 transition-colors"
                 aria-label="Close modal"
               >
-                <X className="w-5 h-5 text-[#c59b27]" />
+                <X className="w-5 h-5 text-[#b89b6f]" />
               </button>
 
               {/* Modal Header */}
               <div className="flex items-center space-x-3 pr-8">
-                <div className="p-3 rounded-2xl bg-[#16161c] border border-[#c59b27]/30 text-[#c59b27]">
+                <div className="p-3 rounded-2xl bg-[#060701] border border-[#b89b6f]/30 text-[#b89b6f]">
                   <ShieldCheck className="w-6 h-6" />
                 </div>
                 <div>
-                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-[#16161c] text-[#e5b842] border border-[#c59b27]/30">
+                  <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30">
                     {selectedCert.category}
                   </span>
                   <h3 className="text-xl sm:text-2xl font-serif-display font-normal text-white mt-1">
@@ -149,10 +149,10 @@ export const Certifications = () => {
               </div>
 
               {/* Modal Details Grid */}
-              <div className="space-y-3 text-sm text-neutral-300 border-t border-b border-[#1f1f26] py-5">
+              <div className="space-y-3 text-sm text-neutral-300 border-t border-b border-[#b89b6f]/20 py-5">
                 <div className="flex items-center justify-between text-xs font-mono">
                   <span className="text-neutral-500 uppercase">Issuing Body:</span>
-                  <span className="text-[#e5b842] font-semibold">{selectedCert.issuer}</span>
+                  <span className="text-[#e2d2b8] font-semibold">{selectedCert.issuer}</span>
                 </div>
                 <div className="flex items-center justify-between text-xs font-mono">
                   <span className="text-neutral-500 uppercase">Date of Issue:</span>
@@ -161,7 +161,7 @@ export const Certifications = () => {
                 {selectedCert.credentialId && (
                   <div className="flex items-center justify-between text-xs font-mono">
                     <span className="text-neutral-500 uppercase">Credential ID:</span>
-                    <span className="text-[#e5b842] font-mono">{selectedCert.credentialId}</span>
+                    <span className="text-[#e2d2b8] font-mono">{selectedCert.credentialId}</span>
                   </div>
                 )}
                 <div>
@@ -174,7 +174,7 @@ export const Certifications = () => {
 
               {/* Embedded PDF Frame if Certificate File is set */}
               {selectedCert.certificateFile && (
-                <div className="rounded-2xl overflow-hidden border border-[#22222a] bg-[#070709] h-64 sm:h-80 relative">
+                <div className="rounded-2xl overflow-hidden border border-[#b89b6f]/25 bg-[#070709] h-64 sm:h-80 relative">
                   <iframe
                     src={`${selectedCert.certificateFile}#toolbar=0`}
                     className="w-full h-full border-0"
@@ -196,7 +196,7 @@ export const Certifications = () => {
                       href={selectedCert.certificateFile}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider bg-[#c59b27] text-black hover:bg-[#e5b842] transition-colors"
+                      className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider bg-[#b89b6f] text-[#060701] hover:bg-[#e2d2b8] transition-colors"
                     >
                       <Download className="w-4 h-4" />
                       <span>Open Full PDF</span>
@@ -208,7 +208,7 @@ export const Certifications = () => {
                       href={selectedCert.credentialUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider bg-[#16161c] text-[#e5b842] border border-[#c59b27]/30 hover:bg-[#c59b27] hover:text-black transition-colors"
+                      className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30 hover:bg-[#b89b6f] hover:text-[#060701] transition-colors"
                     >
                       <span>Verify Credential</span>
                       <ExternalLink className="w-3.5 h-3.5" />

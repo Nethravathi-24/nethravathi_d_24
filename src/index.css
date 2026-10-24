@@ -1,16 +1,27 @@
 @import "tailwindcss";
 
+@theme {
+  --color-obsidian: #0b0d06;
+  --color-obsidian-card: #060701;
+  --color-obsidian-surface: #101309;
+  --color-champagne: #b89b6f;
+  --color-champagne-light: #cbb48e;
+  --color-cream: #e2d2b8;
+  --color-cream-soft: #f4ecdf;
+  --color-cream-muted: #9e9382;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: #08080a;
-    color: #f4f4f6;
+    background-color: #0b0d06;
+    color: #e2d2b8;
   }
   
   body {
-    background-color: #08080a;
-    color: #f4f4f6;
+    background-color: #0b0d06;
+    color: #e2d2b8;
     overflow-x: hidden;
   }
 }
@@ -30,61 +41,62 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #08080a;
+  background: #0b0d06;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1c1c22;
+  background: #191d12;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #c59b27;
+  background: #b89b6f;
 }
 
 /* Editorial Glassmorphism & Cards */
 .glass-panel {
-  background: rgba(13, 13, 17, 0.75);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(6, 7, 1, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(184, 155, 111, 0.16);
 }
 
 .glass-nav {
-  background: rgba(8, 8, 10, 0.85);
+  background: rgba(11, 13, 6, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(184, 155, 111, 0.14);
 }
 
 .glass-card {
-  background: #0c0c0f;
+  background: #060701;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid #1a1a20;
+  border: 1px solid rgba(184, 155, 111, 0.16);
 }
 
 .glass-card:hover {
-  border-color: rgba(197, 155, 39, 0.35);
-  box-shadow: 0 10px 30px -10px rgba(197, 155, 39, 0.1);
+  border-color: rgba(184, 155, 111, 0.45);
+  box-shadow: 0 12px 32px -8px rgba(184, 155, 111, 0.12);
 }
 
 /* Gold Glow Utilities */
 .radial-glow-gold {
-  background: radial-gradient(circle at 50% 50%, rgba(197, 155, 39, 0.12) 0%, rgba(8, 8, 10, 0) 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(184, 155, 111, 0.12) 0%, rgba(11, 13, 6, 0) 70%);
 }
 
 /* Pill badge style matching reference site */
 .editorial-pill {
-  background-color: #121216;
-  border: 1px solid #22222a;
-  color: #d1d1d6;
+  background-color: #060701;
+  border: 1px solid rgba(184, 155, 111, 0.22);
+  color: #e2d2b8;
   transition: all 0.2s ease-in-out;
 }
 
 .editorial-pill:hover {
-  border-color: rgba(197, 155, 39, 0.6);
-  color: #e5b842;
+  border-color: rgba(184, 155, 111, 0.6);
+  color: #f4ecdf;
+  background-color: rgba(184, 155, 111, 0.08);
 }
 
 /* Subtle Floating Animation */
@@ -103,10 +115,10 @@
 
 @keyframes pulseGlow {
   0%, 100% {
-    opacity: 0.35;
+    opacity: 0.3;
   }
   50% {
-    opacity: 0.75;
+    opacity: 0.7;
   }
 }
 

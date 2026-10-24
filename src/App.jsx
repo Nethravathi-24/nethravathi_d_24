@@ -17,7 +17,7 @@ import { Footer } from './components/Footer.jsx';
 
 export function App() {
   return (
-    <div className="min-h-screen bg-[#08080a] text-[#f4f4f6] selection:bg-[#c59b27]/30 selection:text-[#f4e09e]">
+    <div className="min-h-screen bg-[#0B0D06] text-[#E2D2B8] selection:bg-[#B89B6F]/30 selection:text-[#E2D2B8]">
       {/* Sticky Navigation Bar */}
       <Navbar />
 
