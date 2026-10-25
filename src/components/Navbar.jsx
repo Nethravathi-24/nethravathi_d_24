@@ -9,7 +9,6 @@ const navItems = [
   { name: 'SKILLS', href: '#skills' },
   { name: 'PROJECTS', href: '#projects' },
   { name: 'RESEARCH', href: '#publications' },
-  { name: 'ARCHITECTURE', href: '#architecture' },
   { name: 'EXPERIENCE', href: '#experience' },
   { name: 'CERTIFICATIONS', href: '#certifications' },
   { name: 'CONTACT', href: '#contact' },

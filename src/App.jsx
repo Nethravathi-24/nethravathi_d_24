@@ -6,7 +6,6 @@ import { Skills } from './components/Skills.jsx';
 import { Projects } from './components/Projects.jsx';
 import { FinalYearProject } from './components/FinalYearProject.jsx';
 import { Publications } from './components/Publications.jsx';
-import { ArchitectureVisualizer } from './components/ArchitectureVisualizer.jsx';
 import { Experience } from './components/Experience.jsx';
 import { Certifications } from './components/Certifications.jsx';
 import { Education } from './components/Education.jsx';
@@ -41,10 +40,7 @@ export function App() {
         {/* 6. Research & Publications Section */}
         <Publications />
 
-        {/* 7. System Architecture & Workflows Section */}
-        <ArchitectureVisualizer />
-
-        {/* 8. Internships / Experience Section */}
+        {/* 7. Internships / Experience Section */}
         <Experience />
 
         {/* 9. Certifications & Accreditations Section */}

@@ -1,13 +1,16 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Github, ExternalLink, Sparkles, ChevronRight, Info, Terminal } from 'lucide-react';
+import { Github, ExternalLink, Sparkles, ChevronRight, Info, Terminal, Network } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
+import { ProjectArchitectureModal } from './ProjectArchitectureModal.jsx';
+import { projectArchitectures } from '../data/projectArchitectures.js';
 
 const categories = ['All', 'AI/ML', 'Full Stack', 'Backend', 'Java', 'DevOps'];
 
 export const Projects = () => {
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [activeTooltip, setActiveTooltip] = useState(null);
+  const [selectedArchProject, setSelectedArchProject] = useState(null);
 
   const { projects } = portfolioData;
 
@@ -321,6 +324,23 @@ export const Projects = () => {
 
                 {/* Card Action Links */}
                 <div className="pt-4 border-t border-[#b89b6f]/20 flex flex-col gap-3">
+                  {/* System Architecture Action Button */}
+                  <button
+                    type="button"
+                    onClick={() => setSelectedArchProject(project)}
+                    className="inline-flex items-center justify-between space-x-2 text-xs font-mono text-[#e2d2b8] hover:text-[#f4ecdf] transition-all bg-[#0B0D06] hover:bg-[#b89b6f]/15 px-3.5 py-2.5 rounded-xl border border-[#b89b6f]/30 hover:border-[#b89b6f]/70 w-full group/arch shadow-sm focus:outline-none focus:ring-1 focus:ring-[#b89b6f]"
+                    aria-haspopup="dialog"
+                    aria-label={`View system architecture for ${project.name}`}
+                  >
+                    <div className="flex items-center space-x-2">
+                      <Network className="w-4 h-4 text-[#b89b6f] group-hover/arch:scale-110 transition-transform shrink-0" />
+                      <span className="font-semibold tracking-wide">System Architecture</span>
+                    </div>
+                    <span className="text-[10px] text-[#b89b6f] group-hover/arch:translate-x-0.5 transition-transform font-mono">
+                      Explore Diagram →
+                    </span>
+                  </button>
+
                   {/* GitHub Repo Link displaying full repository slug e.g. Nethravathi-24/AI-CODE-REVIEW-ASSISSTANT */}
                   {project.githubUrl && project.githubUrl !== '#' ? (
                     <a
@@ -375,6 +395,14 @@ export const Projects = () => {
         </div>
 
       </div>
+
+      {/* System Architecture Popup Modal */}
+      <ProjectArchitectureModal
+        isOpen={!!selectedArchProject}
+        onClose={() => setSelectedArchProject(null)}
+        project={selectedArchProject}
+        architecture={selectedArchProject ? projectArchitectures[selectedArchProject.id] : null}
+      />
     </section>
   );
 };
