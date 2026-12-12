@@ -88,14 +88,14 @@ export const Achievements = () => {
 
                 {/* Photo Thumbnail Strip if photos exist */}
                 {item.photos && item.photos.length > 0 && (
-                  <div className={`grid gap-2.5 pt-2 ${item.photos.length === 1 ? 'grid-cols-1' : 'grid-cols-3'}`}>
+                  <div className="grid grid-cols-3 gap-2.5 pt-2">
                     {item.photos.map((photo, pIdx) => (
                       <button
                         key={pIdx}
                         type="button"
                         onClick={() => openGallery(item, pIdx)}
-                        className={`relative rounded-xl overflow-hidden border border-[#b89b6f]/25 hover:border-[#b89b6f] transition-all bg-[#0B0D06] group/thumb focus:outline-none focus:ring-1 focus:ring-[#b89b6f] ${
-                          item.photos.length === 1 ? 'aspect-[16/9]' : 'aspect-[4/3]'
+                        className={`relative rounded-xl overflow-hidden border border-[#b89b6f]/25 hover:border-[#b89b6f] transition-all aspect-[4/3] bg-[#0B0D06] group/thumb focus:outline-none focus:ring-1 focus:ring-[#b89b6f] ${
+                          item.photos.length === 1 ? 'col-start-2' : ''
                         }`}
                         title={photo.caption}
                       >
