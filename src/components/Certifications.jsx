@@ -76,7 +76,7 @@ export const Certifications = () => {
               <div className="pt-4 border-t border-[#b89b6f]/20 flex items-center justify-between gap-2">
                 <span className="flex items-center space-x-1.5 text-xs font-mono text-emerald-400 shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>Verified PDF</span>
+                  <span>{cert.certificateFile ? 'Verified PDF' : 'Verified Credential'}</span>
                 </span>
 
                 <div className="flex items-center space-x-2">
@@ -85,7 +85,7 @@ export const Certifications = () => {
                     className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/40 hover:bg-[#b89b6f] hover:text-[#060701] transition-all"
                   >
                     <Eye className="w-3.5 h-3.5" />
-                    <span>Preview</span>
+                    <span>{cert.certificateFile ? 'Preview' : 'Details'}</span>
                   </button>
 
                   {cert.certificateFile && (
@@ -187,7 +187,11 @@ export const Certifications = () => {
               <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
                 <div className="flex items-center space-x-2 text-xs text-emerald-400 font-mono">
                   <CheckCircle2 className="w-4 h-4" />
-                  <span>Verified Official PDF Document</span>
+                  <span>
+                    {selectedCert.certificateFile
+                      ? 'Verified Official PDF Document'
+                      : 'Verified Credential on Resume'}
+                  </span>
                 </div>
 
                 <div className="flex items-center space-x-3">

@@ -23,7 +23,7 @@ export const Experience = () => {
             Internships & <span className="italic text-[#b89b6f] font-normal">industry exposure</span>.
           </h2>
           <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
-            Hands-on technical contributions, hardware interfacing, and Agentic AI engineering internships.
+            Hands-on software development, backend API engineering, conversational AI teamwork, and Agentic AI internships.
           </p>
         </div>
 

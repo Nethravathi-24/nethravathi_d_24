@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, Linkedin, Github, Send, CheckCircle2, MapPin, Copy, Check, AlertCircle, ExternalLink } from 'lucide-react';
+import { Mail, Linkedin, Github, Send, CheckCircle2, MapPin, Copy, Check, AlertCircle, ExternalLink, Phone } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export const Contact = () => {
@@ -103,7 +103,7 @@ export const Contact = () => {
             Let's <span className="italic text-[#b89b6f] font-normal">Connect</span>.
           </h2>
           <p className="text-neutral-400 text-base sm:text-lg max-w-2xl">
-            Open to software development, AI/ML, full-stack internships, campus placement opportunities, and tech collaborations.
+            Open to entry-level software engineering roles, AI/backend development, full-stack opportunities, and tech collaborations.
           </p>
         </div>
 
@@ -194,6 +194,24 @@ export const Contact = () => {
                   </div>
                 </a>
 
+                {/* Phone Card */}
+                {personal.socialLinks.phone && (
+                  <a
+                    href={`tel:${personal.socialLinks.phone.replace(/\s+/g, '')}`}
+                    className="flex items-center space-x-4 p-4 rounded-xl bg-[#060701] border border-[#b89b6f]/25 hover:border-[#b89b6f]/40 transition-all group"
+                  >
+                    <div className="p-3 rounded-lg bg-[#060701] text-[#b89b6f] border border-[#b89b6f]/25 group-hover:scale-105 transition-transform shrink-0">
+                      <Phone className="w-5 h-5" />
+                    </div>
+                    <div className="min-w-0">
+                      <div className="text-[11px] font-mono text-neutral-500 uppercase">Phone</div>
+                      <div className="text-sm font-semibold text-neutral-200 group-hover:text-[#e2d2b8] transition-colors truncate">
+                        {personal.socialLinks.phone}
+                      </div>
+                    </div>
+                  </a>
+                )}
+
                 {/* Location Card */}
                 <div className="flex items-center space-x-4 p-4 rounded-xl bg-[#060701] border border-[#b89b6f]/25">
                   <div className="p-3 rounded-lg bg-[#060701] text-[#b89b6f] border border-[#b89b6f]/25 shrink-0">
@@ -202,7 +220,7 @@ export const Contact = () => {
                   <div className="min-w-0">
                     <div className="text-[11px] font-mono text-neutral-500 uppercase">Location</div>
                     <div className="text-sm font-semibold text-neutral-200 truncate">
-                      T. John Institute of Technology, Bengaluru
+                      T John Institute of Technology, Bengaluru
                     </div>
                   </div>
                 </div>

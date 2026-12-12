@@ -124,22 +124,22 @@ export const HeroVisual = () => {
                 </div>
                 <div className="pl-4">
                   <span className="text-[#a89f91]">college:</span>{' '}
-                  <span className="text-[#e2d2b8]">"T. John Inst. of Tech"</span>,
+                  <span className="text-[#e2d2b8]">"T John Inst. of Tech"</span>,
                 </div>
                 <div className="pl-4">
-                  <span className="text-[#a89f91]">status:</span>{' '}
-                  <span className="text-[#b89b6f]">"B.E. Computer Science Engineer"</span>,
+                  <span className="text-[#a89f91]">cgpa:</span>{' '}
+                  <span className="text-[#b89b6f]">"9.11 / 10 (6th Sem)"</span>,
                 </div>
                 <div className="pl-4">
                   <span className="text-[#a89f91]">focusAreas:</span> [
                 </div>
                 <div className="pl-8 text-[#dcd3c4]">
-                  "Full-Stack Dev", "AI/ML Solutions", "RAG & XAI"
+                  "Backend APIs", "Agentic AI & RAG", "Full-Stack Dev"
                 </div>
                 <div className="pl-4">],</div>
                 <div className="pl-4">
                   <span className="text-[#a89f91]">seeking:</span>{' '}
-                  <span className="text-[#b89b6f]">"Internships & Placements"</span>
+                  <span className="text-[#b89b6f]">"Entry-Level Software Engineering"</span>
                 </div>
                 <div>{'}'};</div>
               </motion.div>

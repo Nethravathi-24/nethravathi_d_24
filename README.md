@@ -19,20 +19,25 @@ Built using **React**, **Vite**, **Tailwind CSS**, **Framer Motion**, and **Luci
 ## 🚀 How to Run the Project
 
 ### 1. Install Dependencies
+
 ```bash
 npm install
 ```
 
 ### 2. Run Local Development Server
+
 ```bash
 npm run dev
 ```
+
 Open your browser and navigate to `http://localhost:5173/`.
 
 ### 3. Build for Production
+
 ```bash
 npm run build
 ```
+
 The optimized production bundle will be generated in the `dist/` directory.
 
 ---

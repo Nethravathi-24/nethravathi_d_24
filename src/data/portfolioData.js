@@ -6,30 +6,31 @@
 export const portfolioData = {
   personal: {
     name: "Nethravathi D",
-    role: "B.E. Computer Science Engineer",
-    currentStatus: "B.E. Computer Science Engineer",
-    educationSummary: "B.E. Computer Science & Engineering",
-    college: "T. John Institute of Technology",
-    tagline: "Building practical software solutions with AI, full-stack development, and modern technologies.",
+    role: "Final-Year B.E. CSE Student & AI/Backend Developer",
+    currentStatus: "Final-Year B.E. CSE • 9.11 CGPA",
+    educationSummary: "B.E. in Computer Science and Engineering (2023 – 2027)",
+    college: "T John Institute of Technology",
+    tagline: "Building practical, reliable software with AI applications, backend APIs, and modern full-stack technologies.",
     
     // Student positioning
     bioParagraphs: [
-      "I am a Computer Science and Engineering graduate interested in software development, artificial intelligence, full-stack development, and building practical technology solutions.",
-      "My academic journey and hands-on projects focus on developing usable web applications, integrating AI capabilities like RAG and Explainable AI, and mastering fundamental software engineering practices."
+      "I am a final-year B.E. Computer Science and Engineering student (graduating 2027) at T John Institute of Technology with a 9.11 CGPA through the 6th semester.",
+      "I have hands-on experience building AI applications and backend APIs through internships and academic projects using Python, Java, FastAPI, NestJS, TypeScript, SQL, RAG, and agentic AI frameworks (LangChain, LangGraph). I am seeking an entry-level software engineering role to build practical, reliable software."
     ],
 
     highlights: [
-      { id: "1", title: "CSE Engineer", desc: "B.E. Computer Science" },
-      { id: "2", title: "Project Builder", desc: "Full-Stack & Web Apps" },
-      { id: "3", title: "AI Enthusiast", desc: "RAG, XAI & Prompting" },
-      { id: "4", title: "Full-Stack Learner", desc: "React, Node & Python" }
+      { id: "1", title: "B.E. CSE (2027)", desc: "9.11/10 CGPA (6th Sem)" },
+      { id: "2", title: "Backend & APIs", desc: "FastAPI, NestJS, SQL" },
+      { id: "3", title: "Agentic AI", desc: "LangChain, LangGraph, RAG" },
+      { id: "4", title: "Full-Stack Dev", desc: "React.js & TypeScript" }
     ],
 
     socialLinks: {
       github: "https://github.com/Nethravathi-24",
       linkedin: "https://www.linkedin.com/in/nethravathi-d24/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BEUVWH4VnSZ2wSAw2vVeoFw%3D%3D",
       email: "mailto:nethravathid490@gmail.com",
-      emailRaw: "nethravathid490@gmail.com"
+      emailRaw: "nethravathid490@gmail.com",
+      phone: "+91 9980410074"
     },
 
     profileImage: "/profile.jpg",
@@ -38,101 +39,71 @@ export const portfolioData = {
 
   skills: [
     {
-      category: "PROGRAMMING",
-      skills: ["Python", "Java", "JavaScript", "C"]
+      category: "PROGRAMMING LANGUAGES",
+      skills: ["C", "Python", "Java", "TypeScript", "JavaScript"]
     },
     {
-      category: "FRONTEND",
-      skills: ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"]
+      category: "WEB & BACKEND",
+      skills: ["HTML5", "CSS", "React.js", "FastAPI", "NestJS", "Node.js", "Prisma ORM", "RESTful APIs"]
     },
     {
-      category: "BACKEND",
-      skills: ["Node.js", "FastAPI", "Flask"]
+      category: "DATABASES",
+      skills: ["SQL", "MySQL", "SQLite", "PostgreSQL", "DBMS Fundamentals"]
     },
     {
-      category: "DATABASE",
-      skills: ["MySQL", "MongoDB", "SQLite", "PostgreSQL", "Firebase"]
+      category: "AI & GENERATIVE AI",
+      skills: ["LangChain", "LangGraph", "Retrieval-Augmented Generation (RAG)", "Agentic AI", "Prompt Engineering", "Explainable AI (XAI)", "Ollama"]
     },
     {
-      category: "AI / ML",
-      skills: ["AI/ML fundamentals", "Explainable AI", "LangChain", "LangGraph", "RAG", "Agentic AI", "Prompt Engineering", "Ollama"]
-    },
-    {
-      category: "DEVOPS / CLOUD",
-      skills: ["Docker", "Kubernetes", "Minikube", "kubectl", "Microsoft Azure", "Cloud Computing"]
+      category: "DEVOPS & CLOUD",
+      skills: ["Cloud Computing", "Kubernetes", "Docker", "Minikube", "kubectl", "Microsoft Azure"]
     },
     {
       category: "TOOLS & CONCEPTS",
-      skills: ["Git", "GitHub", "VS Code", "REST APIs", "Swagger UI", "Jupyter Notebook", "Linux", "Software Testing", "Antigravity"]
+      skills: ["Git", "GitHub", "VS Code", "Eclipse", "Jupyter Notebook", "Excel", "API Testing (Swagger UI)", "Software Testing", "Linux Basics"]
     }
   ],
 
   projects: [
     {
-      id: "ai-code-review-assistant",
-      name: "AI Code Review Assistant",
+      id: "rag-customer-support",
+      name: "RAG-Based Customer Support Bot",
+      subtitle: "Innomatics internship project",
+      period: "May 2026",
       category: "AI/ML",
-      technologies: ["Python", "Streamlit", "LangChain", "LLM", "AI"],
-      description: "An automated AI code review assistant built with Python and Streamlit that analyzes code snippets, detects bugs and security vulnerabilities, suggests performance optimizations, and provides actionable code refactoring feedback.",
+      technologies: ["Python", "LangChain", "LangGraph", "RAG", "Ollama", "REST APIs"],
+      description: "Developed an AI-powered customer support system using Retrieval-Augmented Generation (RAG) for query answering, with integrated backend APIs for query handling and response generation.",
       features: [
-        "Automated code quality & bug detection",
-        "AI-powered refactoring & performance tuning",
-        "Interactive Streamlit web application",
-        "Multi-language code parsing & feedback"
+        "Document ingestion & vector embeddings",
+        "LangChain & LangGraph RAG pipeline orchestration",
+        "Backend API integration for query handling & response generation",
+        "Context-aware grounded query responses"
       ],
-      githubUrl: "https://github.com/Nethravathi-24/AI-CODE-REVIEW-ASSISSTANT",
-      liveUrl: "https://ai-code-review-assisstant.streamlit.app/",
-      featured: true,
-      interactiveDisplay: {
-        categoryTag: "STREAMLIT / LLM / CODE REVIEW",
-        windowTitle: "AI_CODE_REVIEW_ASSISTANT // STREAMLIT_APP",
-        statusText: "Streamlit App Ready",
-        inputLabel: "Python Code Submitted for AI Review:",
-        inputContent: "def process_user_data(data):\n    res = []\n    for i in range(len(data)):\n        if data[i]['status'] == 'active':\n            res.append(data[i]['id'])\n    return res",
-        outputLabel: "AI Assistant Feedback & Refactoring:",
-        outputContent: "[AI Code Reviewer - 0 Bugs | 2 Performance Optimizations]:\n• Warning: Avoid range(len()) indexing. Use direct iteration or list comprehension.\n• Refactor: return [item['id'] for item in data if item.get('status') == 'active']\n• Speedup: ~3.2x faster execution & O(1) space complexity."
-      }
-    },
-    {
-      id: "reunite",
-      name: "ReUNITE – Lost & Found Portal",
-      category: "Full Stack",
-      technologies: ["React", "JavaScript", "HTML", "CSS", "Node.js", "Socket.IO"],
-      description: "A smart lost-and-found platform designed for colleges and public spaces. Users can report lost or found items, upload images, use geolocation, communicate through chat, and receive notifications. The system supports AI-assisted matching of lost and found items.",
-      features: [
-        "Lost item posting & details",
-        "Found item posting with verification",
-        "Image upload capability",
-        "Geolocation & interactive map markers",
-        "Real-time chat messaging",
-        "Instant user notifications",
-        "AI-assisted matching concepts",
-        "Admin control dashboard"
-      ],
-      githubUrl: "https://github.com/Nethravathi-24/ReUNITE-lost-found-portal",
+      githubUrl: "https://github.com/Nethravathi-24/RAG-Based-Customer-Support-Bot",
       liveUrl: "#",
       featured: true,
       interactiveDisplay: {
-        categoryTag: "FULL STACK / REALTIME SOCKET",
-        windowTitle: "REUNITE_PORTAL // SOCKET_IO_CHAT",
-        statusText: "Live WebSockets Active",
-        inputLabel: "Real-Time Geolocation & Match Stream:",
-        inputContent: "[Socket.IO] New Lost Item Event: \"MacBook Pro M2\"\n[GPS] Radius Match: T. John Campus Block-B (0.02km)\n[AI Engine] Image Vector Match Confidence: 96.8%",
-        outputLabel: "System Handover Notification:",
-        outputContent: "[Match Notification Sent]:\nFounder: \"Student #4092\" <-> Owner: \"Nethravathi D\"\nStatus: Item claim verification pending admin approval."
+        categoryTag: "AI / RAG / LANGCHAIN",
+        windowTitle: "RAG_AI_CUSTOMER_SUPPORT // CHROMADB_OLLAMA_LLM",
+        statusText: "Vector Store: Ready",
+        inputLabel: "Knowledge Base Search Query:",
+        inputContent: "User Query: \"How do I configure API webhook retries?\"\nChromaDB Vector Store: Retreived Top-3 Embedding Chunks (Similarity: 0.94)\nContext Chunk: \"Section 4.2: Webhooks use exponential backoff...\"",
+        outputLabel: "Grounded Ollama LLM Response:",
+        outputContent: "AI Assistant (Synthesized with KB):\n\"According to Section 4.2: Webhooks use exponential backoff with a maximum of 5 retry cycles before pushing to the Dead Letter Queue.\""
       }
     },
     {
       id: "aiops-k8s",
-      name: "AIOps Kubernetes Agent",
+      name: "Agentic AI-Ops Assistant for Kubernetes Clusters",
+      period: "Apr 2026",
       category: "DevOps",
-      technologies: ["Python", "AI", "Kubernetes", "Docker", "Minikube", "kubectl"],
-      description: "An AI-assisted Kubernetes operations project designed to monitor containerized workloads, identify operational issues, and assist with troubleshooting.",
+      technologies: ["Python", "Agentic AI", "Kubernetes", "Docker", "Minikube", "kubectl"],
+      description: "Built an AI-powered monitoring and failure detection system for Kubernetes clusters with log-based root cause analysis and real-time dashboard visualization.",
       features: [
-        "Container & cluster status monitoring",
-        "Automated log parsing & error detection",
-        "AI troubleshooting recommendations",
-        "Minikube local cluster integration"
+        "Kubernetes cluster monitoring & failure detection",
+        "Automated log-based root cause analysis (RCA)",
+        "Real-time incident & cluster health dashboard visualization",
+        "Minikube & kubectl operational workflow integration"
       ],
       githubUrl: "https://github.com/Nethravathi-24/AIOps-Kubernetes-Agent",
       liveUrl: "https://dual-404-ai-ops-kubernetes-agent.onrender.com/",
@@ -148,28 +119,80 @@ export const portfolioData = {
       }
     },
     {
-      id: "rag-customer-support",
-      name: "RAG-Based Customer Support Bot",
-      category: "AI/ML",
-      technologies: ["Python", "LangChain", "Ollama", "RAG"],
-      description: "A retrieval-augmented customer support assistant that uses a knowledge base to provide contextual responses.",
+      id: "library-mgmt-fastapi",
+      name: "Library Management System",
+      period: "Feb 2026",
+      category: "Backend",
+      technologies: ["Python", "FastAPI", "SQLite", "RESTful APIs", "Pydantic", "Swagger UI"],
+      description: "Built RESTful APIs with FastAPI to manage book and user records with CRUD operations on a SQLite database, implementing API routing and endpoint testing using Swagger UI.",
       features: [
-        "Document ingestion & vector embeddings",
-        "LangChain RAG pipeline orchestration",
-        "Local LLM inference via Ollama",
-        "Context-aware query responses"
+        "Book & user record management with SQLite CRUD operations",
+        "RESTful API routing, issuing & returning workflows",
+        "Pydantic schema data validation & error handling",
+        "Interactive endpoint testing using Swagger UI"
       ],
-      githubUrl: "https://github.com/Nethravathi-24/RAG-Based-Customer-Support-Bot",
+      githubUrl: "https://github.com/Nethravathi-24/LibraryManagementSystem-FastAPI",
       liveUrl: "#",
+      featured: true,
+      interactiveDisplay: {
+        categoryTag: "PYTHON / FASTAPI / SQLITE",
+        windowTitle: "FASTAPI_LIBRARY_REST_SERVICES // SWAGGER_DOCS",
+        statusText: "FastAPI Service: Active",
+        inputLabel: "FastAPI Routes & SQLite CRUD Operations:",
+        inputContent: "GET  /api/v1/books        -> List all indexed books\nPOST /api/v1/users        -> Register user record in SQLite\nPOST /api/v1/issue        -> Issue book with Pydantic validation\nPOST /api/v1/return       -> Return book & update availability",
+        outputLabel: "Response 200 OK (Swagger UI):",
+        outputContent: "{\n  \"status\": \"success\",\n  \"book_id\": \"BK-9021\",\n  \"title\": \"RESTful Microservices with FastAPI\",\n  \"issued_to\": \"Nethravathi D\",\n  \"data_validation\": \"Pydantic Verified\",\n  \"storage\": \"SQLite Database\"\n}"
+      }
+    },
+    {
+      id: "reunite",
+      name: "Reunite Lost and Found – Web Application",
+      period: "Nov 2025",
+      category: "Full Stack",
+      technologies: ["React", "JavaScript", "HTML5", "CSS", "Node.js", "Socket.IO"],
+      description: "Developed a web application for reporting and tracking lost and found items, designing user interface pages and implementing form-based data entry, geolocation matching, and real-time notifications.",
+      features: [
+        "Lost & found item reporting and tracking workflows",
+        "Designed UI pages with form-based data entry",
+        "Geolocation & interactive campus map markers",
+        "Real-time chat messaging & instant notifications"
+      ],
+      githubUrl: "https://github.com/Nethravathi-24/ReUNITE-lost-found-portal",
+      liveUrl: "#",
+      featured: true,
+      interactiveDisplay: {
+        categoryTag: "FULL STACK / REALTIME SOCKET",
+        windowTitle: "REUNITE_PORTAL // SOCKET_IO_CHAT",
+        statusText: "Live WebSockets Active",
+        inputLabel: "Real-Time Geolocation & Match Stream:",
+        inputContent: "[Socket.IO] New Lost Item Event: \"MacBook Pro M2\"\n[GPS] Radius Match: T. John Campus Block-B (0.02km)\n[AI Engine] Image Vector Match Confidence: 96.8%",
+        outputLabel: "System Handover Notification:",
+        outputContent: "[Match Notification Sent]:\nFounder: \"Student #4092\" <-> Owner: \"Nethravathi D\"\nStatus: Item claim verification pending admin approval."
+      }
+    },
+    {
+      id: "ai-code-review-assistant",
+      name: "AI Code Review Assistant",
+      category: "AI/ML",
+      technologies: ["Python", "Streamlit", "LangChain", "LLM", "AI"],
+      description: "An automated AI code review assistant built with Python and Streamlit that analyzes code snippets, detects bugs and security vulnerabilities, suggests performance optimizations, and provides actionable code refactoring feedback.",
+      features: [
+        "Automated code quality & bug detection",
+        "AI-powered refactoring & performance tuning",
+        "Interactive Streamlit web application",
+        "Multi-language code parsing & feedback"
+      ],
+      githubUrl: "https://github.com/Nethravathi-24/AI-CODE-REVIEW-ASSISSTANT",
+      liveUrl: "https://ai-code-review-assisstant.streamlit.app/",
       featured: false,
       interactiveDisplay: {
-        categoryTag: "AI / RAG / LANGCHAIN",
-        windowTitle: "RAG_AI_CUSTOMER_SUPPORT // CHROMADB_OLLAMA_LLM",
-        statusText: "Vector Store: Ready",
-        inputLabel: "Knowledge Base Search Query:",
-        inputContent: "User Query: \"How do I configure API webhook retries?\"\nChromaDB Vector Store: Retreived Top-3 Embedding Chunks (Similarity: 0.94)\nContext Chunk: \"Section 4.2: Webhooks use exponential backoff...\"",
-        outputLabel: "Grounded Ollama LLM Response:",
-        outputContent: "AI Assistant (Synthesized with KB):\n\"According to Section 4.2: Webhooks use exponential backoff with a maximum of 5 retry cycles before pushing to the Dead Letter Queue.\""
+        categoryTag: "STREAMLIT / LLM / CODE REVIEW",
+        windowTitle: "AI_CODE_REVIEW_ASSISTANT // STREAMLIT_APP",
+        statusText: "Streamlit App Ready",
+        inputLabel: "Python Code Submitted for AI Review:",
+        inputContent: "def process_user_data(data):\n    res = []\n    for i in range(len(data)):\n        if data[i]['status'] == 'active':\n            res.append(data[i]['id'])\n    return res",
+        outputLabel: "AI Assistant Feedback & Refactoring:",
+        outputContent: "[AI Code Reviewer - 0 Bugs | 2 Performance Optimizations]:\n• Warning: Avoid range(len()) indexing. Use direct iteration or list comprehension.\n• Refactor: return [item['id'] for item in data if item.get('status') == 'active']\n• Speedup: ~3.2x faster execution & O(1) space complexity."
       }
     },
     {
@@ -195,31 +218,6 @@ export const portfolioData = {
         inputContent: "[JDBC] Connection Established: MySQL localhost:3306/wallet_db\n[Tx-1092] START TRANSACTION;\n[Tx-1092] UPDATE accounts SET balance = balance - 500 WHERE id = 101;\n[Tx-1092] UPDATE accounts SET balance = balance + 500 WHERE id = 204;",
         outputLabel: "Transaction Verification Result:",
         outputContent: "[Response 200 OK (JDBC Commit)]:\n{\n  \"status\": \"SUCCESS\",\n  \"transaction_id\": \"TX-1092\",\n  \"transferred\": 500,\n  \"sender_id\": 101,\n  \"receiver_id\": 204,\n  \"acid_verified\": true\n}"
-      }
-    },
-    {
-      id: "library-mgmt-fastapi",
-      name: "Library Management System (FastAPI)",
-      category: "Backend",
-      technologies: ["Python", "FastAPI", "REST API", "Pydantic", "Swagger UI", "Uvicorn"],
-      description: "A RESTful Library Management System built using FastAPI that allows users to manage books, issue and return them, and perform search and count operations. Demonstrates core backend concepts including API design, data validation, and in-memory data handling.",
-      features: [
-        "Book catalog management & RESTful CRUD endpoints",
-        "Book issuing, returning & status tracking workflows",
-        "Search & statistical count aggregation APIs",
-        "Pydantic schema data validation & Swagger UI docs"
-      ],
-      githubUrl: "https://github.com/Nethravathi-24/LibraryManagementSystem-FastAPI",
-      liveUrl: "#",
-      featured: true,
-      interactiveDisplay: {
-        categoryTag: "PYTHON / FASTAPI / REST API",
-        windowTitle: "FASTAPI_LIBRARY_REST_SERVICES // SWAGGER_DOCS",
-        statusText: "FastAPI Service: Active",
-        inputLabel: "FastAPI Routes & Pydantic Validation:",
-        inputContent: "GET  /api/v1/books        -> List all indexed books\nPOST /api/v1/issue        -> Issue book with Pydantic payload validation\nPOST /api/v1/return       -> Return book & update availability\nGET  /api/v1/stats/count -> Get category count statistics",
-        outputLabel: "Response 200 OK (Swagger UI / Postman):",
-        outputContent: "{\n  \"status\": \"success\",\n  \"book_id\": \"BK-9021\",\n  \"title\": \"RESTful Microservices with FastAPI\",\n  \"issued_to\": \"Nethravathi D\",\n  \"data_validation\": \"Pydantic Verified\",\n  \"storage\": \"In-Memory Data Handler\"\n}"
       }
     }
   ],
@@ -255,50 +253,61 @@ export const portfolioData = {
 
   experience: [
     {
-      company: "INNOMATICS RESEARCH LAB",
+      company: "XCEL Corp",
+      role: "Techie Elite Program Participant, Conversational AI Team",
+      period: "Aug 2026 – Present",
+      description: "Participating in an industry-oriented technical program focused on practical software development and enterprise conversational AI team projects.",
+      highlights: [
+        "Participating in an industry-oriented technical program focused on practical software development and team projects.",
+        "Working in a team of approximately 10 to develop an enterprise conversational AI application using React.js.",
+        "Contributing to frontend UI implementation and planning integration with AI-powered chat services."
+      ],
+      skills: ["React.js", "Conversational AI", "Frontend UI", "Team Collaboration"]
+    },
+    {
+      company: "CCI",
+      role: "Software Development Intern",
+      period: "Jul 2026 – Sep 2026",
+      description: "Contributed to a team-built CRM/HRMS application with a NestJS, TypeScript, Prisma ORM, and PostgreSQL backend.",
+      highlights: [
+        "Contributed to a team-built CRM/HRMS application with a NestJS, TypeScript, Prisma ORM, and PostgreSQL backend.",
+        "Worked on a backend lead-import API (POST /api/v1/leads/import) for CSV/XLSX file processing and data integration.",
+        "Collaborated with the development team using Git within a modular codebase."
+      ],
+      skills: ["NestJS", "TypeScript", "Prisma ORM", "PostgreSQL", "REST APIs", "Git"]
+    },
+    {
+      company: "Innomatics Research Lab",
       role: "Agentic AI Intern",
       period: "Feb 2026 – May 2026",
-      description: "Worked on Agentic AI applications using LangChain, RAG and LangGraph, building intelligent customer support agents.",
+      description: "Built agentic AI applications using LangChain and LangGraph, using RAG to ground responses in retrieved information.",
       highlights: [
-        "Worked on Agentic AI applications using LangChain, RAG and LangGraph.",
-        "Built RAG Based Customer Support Bot focused on intelligent agents and retrieval systems."
+        "Built agentic AI applications using LangChain and LangGraph, using RAG to ground responses in retrieved information.",
+        "Developed a RAG-based customer support bot focused on intelligent agents and retrieval systems."
       ],
-      skills: ["Agentic AI", "LangChain", "RAG", "LangGraph", "Retrieval Systems"]
+      skills: ["LangChain", "LangGraph", "RAG", "Agentic AI", "Retrieval Systems"]
     },
     {
       company: "COMEDKARES",
       role: "Student Project Contributor",
-      period: "Sep 2024 - Nov 2024",
-      description: "Built Arduino-based prototypes with sensors and actuators, implementing basic embedded programming and hardware interfacing.",
+      period: "Sep 2024 – Nov 2024",
+      description: "Built Arduino-based prototypes with sensors and actuators using basic embedded programming and hardware interfacing.",
       highlights: [
-        "Built Arduino-based prototypes with sensors and actuators",
-        "Implemented basic embedded programming and hardware interfacing"
+        "Built Arduino-based prototypes with sensors and actuators using basic embedded programming and hardware interfacing."
       ],
       skills: ["Arduino", "Embedded Systems", "Hardware Interfacing", "Sensors & Actuators"]
-    },
-    {
-      company: "IN-BIOT Private Limited",
-      role: "Microsoft Azure AI Fundamentals Intern",
-      period: "Mar 2024 - Dec 2024",
-      description: "Completed internship modules focusing on Microsoft Azure AI Fundamentals, cloud computing principles, and AI solution architectures.",
-      highlights: [
-        "Completed internship training on Microsoft Azure AI Fundamentals and cloud concepts.",
-        "Gained practical exposure to Azure AI services, machine learning fundamentals, and cloud platform workflows."
-      ],
-      skills: ["Microsoft Azure", "Azure AI", "Cloud Computing", "AI Fundamentals"],
-      certificates: [
-        { name: "AZURE AI FUNDAMENTALS", file: "/certificates/microsoft ai 2nd sem.pdf" },
-        { name: "MICROSOFT AZURE FUNDAMENTALS (AZ-900)", file: "/certificates/microsoft azure 3rd sem.pdf" }
-      ]
     }
   ],
 
   education: [
     {
-      degree: "B.E. Computer Science & Engineering",
-      institution: "T. John Institute of Technology",
-      status: "B.E. Computer Science Engineer",
-      description: "Building strong foundations in computer science core principles, software design, algorithms, database architectures, and artificial intelligence.",
+      level: "Bachelor of Engineering",
+      degree: "B.E. in Computer Science and Engineering",
+      institution: "T John Institute of Technology",
+      location: "Bengaluru, India",
+      period: "2023 – 2027",
+      status: "CGPA: 9.11/10",
+      description: "Final-year undergraduate student (9.11 CGPA through 6th semester) building strong foundations in software design, algorithms, database architectures, backend APIs, and artificial intelligence.",
       coreSubjects: [
         "Data Structures & Algorithms",
         "Database Management Systems",
@@ -307,21 +316,37 @@ export const portfolioData = {
         "Software Engineering",
         "Artificial Intelligence"
       ]
+    },
+    {
+      level: "Pre-University",
+      degree: "Pre-University Course (PUC)",
+      institution: "Holy Spirit PU College",
+      location: "Bengaluru, India",
+      period: "2021 – 2023",
+      status: "Percentage: 92%"
+    },
+    {
+      level: "Secondary School",
+      degree: "SSLC (Class X)",
+      institution: "Gold Moon Academy",
+      location: "Bengaluru, India",
+      period: "2021",
+      status: "Percentage: 93%"
     }
   ],
 
   achievements: [
     {
       title: "Hack2Hire 1.0 (Nile Secure) Hackathon – 4th Place",
-      domain: "Category: Agentic AI & DevOps",
-      description: "Secured 4th place in the Hack2Hire 1.0 national hackathon by developing an Agentic AI assistant for Kubernetes clusters & AIOps.",
-      badge: "4th Place Winner"
+      domain: "Category: Agentic AI & Kubernetes",
+      description: "Secured 4th place in the Hack2Hire 1.0 (Nile Secure) hackathon by building an Agentic AI solution for Kubernetes clusters.",
+      badge: "4th Place"
     },
     {
-      title: "Karnataka Skill Olympics – District Level Competition 2025",
+      title: "Indian Skill Development Competition – State-Level (Zonal)",
       domain: "Domain: Software Testing",
-      description: "Participated and showcased software testing methodologies, quality assurance practices, and structured test execution.",
-      badge: "District Level 2025"
+      description: "Participated in the State-Level (Zonal) Indian Skill Development Competition in Software Testing, demonstrating structured QA and testing methodologies.",
+      badge: "State-Level (Zonal)"
     },
     {
       title: "SHE INNOVATES VRIF VTU",

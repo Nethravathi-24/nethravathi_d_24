@@ -75,11 +75,18 @@ export const Projects = () => {
                 <div>
                   {/* Category & Badge Header */}
                   <div className="flex items-center justify-between gap-2 mb-4">
-                    <span className="px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30">
-                      {project.category}
-                    </span>
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/30">
+                        {project.category}
+                      </span>
+                      {project.period && (
+                        <span className="px-2.5 py-1 rounded-full text-[11px] font-mono text-neutral-400 bg-[#060701] border border-[#b89b6f]/20">
+                          {project.period}
+                        </span>
+                      )}
+                    </div>
                     {project.featured && (
-                      <span className="flex items-center gap-1 text-[11px] font-mono text-[#b89b6f] bg-[#b89b6f]/10 px-2.5 py-0.5 rounded-full border border-[#b89b6f]/20">
+                      <span className="flex items-center gap-1 text-[11px] font-mono text-[#b89b6f] bg-[#b89b6f]/10 px-2.5 py-0.5 rounded-full border border-[#b89b6f]/20 shrink-0">
                         <Sparkles className="w-3 h-3 text-[#b89b6f]" />
                         <span>Featured</span>
                       </span>
@@ -87,9 +94,14 @@ export const Projects = () => {
                   </div>
 
                   {/* Project Name */}
-                  <h3 className="text-xl font-serif-display font-normal text-white group-hover:text-[#e2d2b8] transition-colors mb-3">
+                  <h3 className="text-xl font-serif-display font-normal text-white group-hover:text-[#e2d2b8] transition-colors mb-1">
                     {project.name}
                   </h3>
+                  {project.subtitle && (
+                    <p className="text-xs font-mono text-[#b89b6f] mb-2 italic">
+                      {project.subtitle}
+                    </p>
+                  )}
 
                   {/* Description */}
                   <p className="text-neutral-300 text-sm leading-relaxed mb-5">
@@ -159,18 +171,18 @@ export const Projects = () => {
                       {project.id === 'library-mgmt-fastapi' && (
                         <div className="p-4 grid grid-cols-1 sm:grid-cols-12 gap-3 font-sans text-xs bg-[#0c0c11]">
                           <div className="sm:col-span-5 space-y-2 flex flex-col justify-between">
-                            <div className="text-[11px] font-serif-display font-semibold text-[#b89b6f]">FastAPI Endpoints</div>
+                            <div className="text-[11px] font-serif-display font-semibold text-[#b89b6f]">FastAPI + SQLite Routes</div>
                             <div className="space-y-1.5 font-mono text-[10px]">
                               <div className="px-2 py-1 rounded bg-[#16161f] border border-[#222230] text-emerald-400 font-semibold truncate">GET /api/v1/books</div>
-                              <div className="px-2 py-1 rounded bg-[#16161f] border border-[#222230] text-amber-400 font-semibold truncate">POST /api/v1/issue</div>
-                              <div className="px-2 py-1 rounded bg-[#16161f] border border-[#222230] text-cyan-400 font-semibold truncate">POST /api/v1/return</div>
+                              <div className="px-2 py-1 rounded bg-[#16161f] border border-[#222230] text-amber-400 font-semibold truncate">POST /api/v1/users</div>
+                              <div className="px-2 py-1 rounded bg-[#16161f] border border-[#222230] text-cyan-400 font-semibold truncate">POST /api/v1/issue</div>
                             </div>
                             <button className="w-full py-1.5 rounded-lg text-[10px] font-bold tracking-wider uppercase bg-[#b89b6f] text-[#060701] font-mono">
-                              + ADD NEW BOOK
+                              SWAGGER UI TESTED
                             </button>
                           </div>
                           <div className="sm:col-span-7 space-y-2">
-                            <div className="text-[11px] font-serif-display font-semibold text-white">Live Catalog Registry</div>
+                            <div className="text-[11px] font-serif-display font-semibold text-white">SQLite Catalog & User Records</div>
                             <div className="space-y-1.5 font-mono text-[10px]">
                               <div className="p-2 rounded-lg bg-[#060701] border border-[#20202c] flex items-center justify-between gap-1">
                                 <span className="text-neutral-300 truncate">BK-9021 | Clean Architecture</span>

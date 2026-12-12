@@ -107,7 +107,7 @@ export const projectArchitectures = {
 
   "reunite": {
     id: "reunite",
-    projectName: "ReUNITE – Lost & Found Portal",
+    projectName: "Reunite Lost and Found – Web Application",
     categoryBadge: "FULL STACK // REACT + WEBSOCKETS",
     subtitle: "Real-Time Campus Lost & Found Matching & Verification System",
     overview: "A distributed full-stack architecture built to manage lost and found property across college campuses. React handles client interactions, Node.js/Express manages RESTful item cataloging, Socket.IO provides bi-directional real-time chat for claims, and geolocation coordinates restrict matches to relevant campus buildings.",
@@ -208,7 +208,7 @@ export const projectArchitectures = {
 
   "aiops-k8s": {
     id: "aiops-k8s",
-    projectName: "AIOps Kubernetes Agent",
+    projectName: "Agentic AI-Ops Assistant for Kubernetes Clusters",
     categoryBadge: "DEVOPS // KUBERNETES + AGENTIC AI",
     subtitle: "Automated Workload Telemetry, Crash Triage & AI Root Cause Analysis",
     overview: "An autonomous DevOps monitoring agent designed for Kubernetes environments. It continuously tails cluster events, container health, and pod logs via kubectl and Docker interfaces. When failures like CrashLoopBackOff or OOMKilled occur, an agentic AI diagnostic engine performs automated root-cause analysis and outputs exact YAML remediation patches.",
@@ -513,9 +513,9 @@ export const projectArchitectures = {
   "library-mgmt-fastapi": {
     id: "library-mgmt-fastapi",
     projectName: "Library Management System",
-    categoryBadge: "BACKEND // FASTAPI + PYDANTIC",
-    subtitle: "High-Performance RESTful Architecture & Schema Validation Layer",
-    overview: "A clean, asynchronous RESTful API backend engineered with FastAPI and Python. Provides complete book lifecycle tracking (cataloging, issuing, returning, count statistics) backed by strict Pydantic schema validation, predictable HTTP status codes, and automatic interactive Swagger UI documentation.",
+    categoryBadge: "BACKEND // FASTAPI + SQLITE",
+    subtitle: "RESTful API Architecture with SQLite CRUD & Schema Validation",
+    overview: "A clean, RESTful API backend engineered with FastAPI, Python, and SQLite. Manages book and user records with full CRUD operations on a SQLite database, clean API routing, strict Pydantic schema validation, and interactive endpoint testing via Swagger UI.",
     diagram: {
       nodes: [
         {
@@ -537,7 +537,7 @@ export const projectArchitectures = {
           name: "FastAPI Routing Core",
           type: "Application Layer",
           icon: "Workflow",
-          desc: "REST route matching (/books, /issue, /return, /stats)"
+          desc: "REST route matching (/books, /users, /issue, /return)"
         },
         {
           id: "pydantic",
@@ -548,17 +548,17 @@ export const projectArchitectures = {
         },
         {
           id: "repository",
-          name: "Data Repository & State",
+          name: "SQLite Database",
           type: "Storage Layer",
           icon: "Database",
-          desc: "In-memory book index, loan records & status counters"
+          desc: "Relational book & user records with CRUD persistence"
         }
       ],
       connections: [
         { from: "client", to: "uvicorn", label: "HTTP JSON Request" },
         { from: "uvicorn", to: "fastapi", label: "ASGI Event Loop" },
         { from: "fastapi", to: "pydantic", label: "Type & Schema Validation" },
-        { from: "pydantic", to: "repository", label: "Valid Data Operation" },
+        { from: "pydantic", to: "repository", label: "SQLite CRUD Operation" },
         { from: "repository", to: "client", label: "HTTP 200/201 JSON Response" }
       ]
     },
@@ -567,7 +567,7 @@ export const projectArchitectures = {
         name: "FastAPI REST Controller",
         role: "API Routing & HTTP Protocol",
         tech: "Python, FastAPI",
-        details: "Implements clean REST conventions with parameterized URL routes, HTTP verbs (GET, POST, PUT, DELETE), and explicit error handling with HTTP 404/400 exceptions."
+        details: "Implements clean REST conventions with parameterized URL routes for books and users, HTTP verbs (GET, POST, PUT, DELETE), and explicit error handling with HTTP 404/400 exceptions."
       },
       {
         name: "Pydantic Schema & Type Validation",
@@ -577,36 +577,36 @@ export const projectArchitectures = {
       },
       {
         name: "Interactive OpenAPI / Swagger UI",
-        role: "Documentation & Sandbox",
+        role: "Documentation & Testing",
         tech: "Swagger UI, OpenAPI 3.0",
-        details: "Auto-generated interactive API documentation at /docs, enabling live testing of book checkout, return flows, and category aggregations directly in the browser."
+        details: "Auto-generated interactive API documentation at /docs, enabling live endpoint testing of book and user CRUD, checkout, and return flows directly in the browser."
       },
       {
-        name: "In-Memory State Repository",
-        role: "Data Persistence Handler",
-        tech: "Python Data Structures",
-        details: "Stores active library books, tracks availability status ('Available' vs 'Issued'), records borrower IDs, and computes real-time catalog count metrics."
+        name: "SQLite Relational Persistence Layer",
+        role: "Database Storage",
+        tech: "SQLite, SQL",
+        details: "Persists book catalog records, user accounts, availability status ('Available' vs 'Issued'), and loan records using structured SQLite tables."
       }
     ],
     dataFlow: [
-      { step: "01", action: "REST Endpoint Call", detail: "Client executes POST /api/v1/issue with book identifier and borrower details in JSON format." },
+      { step: "01", action: "REST Endpoint Call", detail: "Client executes POST /api/v1/issue via Swagger UI with book and user identifiers in JSON format." },
       { step: "02", action: "Schema Verification", detail: "Pydantic deserializes payload; returns HTTP 422 with exact field errors if types fail validation." },
-      { step: "03", action: "Availability Check & Mutation", detail: "Controller checks book availability; updates status to 'ISSUED' and timestamps the loan record." },
-      { step: "04", action: "Serialized Response", detail: "FastAPI serializes the updated book model and returns HTTP 200 OK with the updated catalog status." }
+      { step: "03", action: "SQLite CRUD Execution", detail: "Controller verifies book and user records in SQLite, updates availability status to 'ISSUED', and persists the loan." },
+      { step: "04", action: "Serialized Response", detail: "FastAPI serializes the updated record and returns HTTP 200 OK with the updated catalog status." }
     ],
-    technologies: ["Python", "FastAPI", "Pydantic", "REST APIs", "Swagger UI", "Uvicorn"],
+    technologies: ["Python", "FastAPI", "SQLite", "Pydantic", "RESTful APIs", "Swagger UI", "Uvicorn"],
     designDecisions: [
       {
         title: "FastAPI & Pydantic over Flask",
-        rationale: "Delivers automatic JSON schema validation, async performance, and auto-generated Swagger UI docs out of the box."
+        rationale: "Delivers automatic JSON schema validation, async performance, and auto-generated Swagger UI docs out of the box for endpoint testing."
       },
       {
-        title: "Explicit Exception Handlers",
-        rationale: "Returns standardized RFC-compliant error payloads (status, message, timestamp) rather than generic internal server errors."
+        title: "SQLite for Lightweight Relational Persistence",
+        rationale: "Provides ACID-compliant SQL storage for book and user records with zero external database server overhead."
       },
       {
         title: "Decoupled Repository Interface",
-        rationale: "Encapsulates data operations so the current in-memory store can be seamlessly replaced with PostgreSQL/SQLAlchemy without altering API routes."
+        rationale: "Encapsulates SQLite CRUD operations so the storage layer can scale to PostgreSQL without altering API routes."
       }
     ]
   }

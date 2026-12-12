@@ -79,9 +79,9 @@ export const Footer = () => {
             © 2026 Nethravathi D. All rights reserved.
           </div>
           <div className="flex items-center space-x-2">
-            <span>T. John Institute of Technology</span>
+            <span>{personal.college}</span>
             <span>•</span>
-            <span className="text-[#e2d2b8]">B.E. Computer Science Engineer</span>
+            <span className="text-[#e2d2b8]">B.E. CSE (2023 – 2027)</span>
           </div>
         </div>
 

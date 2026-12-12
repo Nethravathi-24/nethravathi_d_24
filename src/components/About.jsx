@@ -9,23 +9,23 @@ export const About = () => {
   const focusCards = [
     {
       icon: <GraduationCap className="w-5 h-5 text-[#b89b6f]" />,
-      title: "B.E. CSE Engineer",
-      desc: "B.E. Computer Science Engineer from T. John Institute of Technology."
+      title: "Final-Year B.E. CSE",
+      desc: "9.11/10 CGPA (through 6th semester) at T John Institute of Technology, graduating 2027."
     },
     {
       icon: <Code className="w-5 h-5 text-[#b89b6f]" />,
-      title: "Project Builder",
-      desc: "Developing full-stack web applications, campus management portals, and software backend tools."
+      title: "Backend & Full-Stack",
+      desc: "Building RESTful APIs and web apps with FastAPI, NestJS, TypeScript, React.js, and SQL databases."
     },
     {
       icon: <Brain className="w-5 h-5 text-[#b89b6f]" />,
-      title: "AI Enthusiast",
-      desc: "Exploring Explainable AI (XAI), Retrieval-Augmented Generation (RAG), and intelligent agents."
+      title: "Agentic AI & RAG",
+      desc: "Developing LangChain, LangGraph, RAG, and Explainable AI (XAI) applications grounded in data."
     },
     {
       icon: <Rocket className="w-5 h-5 text-[#b89b6f]" />,
-      title: "Practical Thinker",
-      desc: "Driven by solving real-world challenges through clean code, algorithms, and modern frameworks."
+      title: "Practical Engineering",
+      desc: "Focused on writing reliable, well-tested software across internships, hackathons, and team projects."
     }
   ];
 
@@ -96,16 +96,16 @@ export const About = () => {
               {/* Stats / Badges pill list */}
               <div className="w-full pt-4 border-t border-[#b89b6f]/20 grid grid-cols-2 gap-2 text-left">
                 <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
-                  <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Degree</span>
-                  <span className="text-xs font-semibold text-[#f4ecdf]">B.E. CSE</span>
+                  <span className="text-[10px] font-mono text-[#a89f91] block uppercase">CGPA</span>
+                  <span className="text-xs font-semibold text-[#e2d2b8]">9.11 / 10</span>
                 </div>
                 <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
                   <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Graduation</span>
-                  <span className="text-xs font-semibold text-[#e2d2b8]">2027 Batch</span>
+                  <span className="text-xs font-semibold text-[#f4ecdf]">2027 Batch</span>
                 </div>
                 <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
                   <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Focus</span>
-                  <span className="text-xs font-semibold text-[#f4ecdf]">AI/ML & Web</span>
+                  <span className="text-xs font-semibold text-[#f4ecdf]">AI & Backend</span>
                 </div>
                 <div className="p-2.5 rounded-lg bg-[#0B0D06] border border-[#b89b6f]/20">
                   <span className="text-[10px] font-mono text-[#a89f91] block uppercase">Hackathon</span>

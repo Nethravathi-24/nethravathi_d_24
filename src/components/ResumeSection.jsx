@@ -65,12 +65,12 @@ export const ResumeSection = () => {
             </motion.div>
           )}
 
-          <div className="pt-4 text-xs font-mono text-neutral-500 flex items-center justify-center space-x-4">
-            <span>Targeting Internships</span>
+          <div className="pt-4 text-xs font-mono text-neutral-500 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <span>Entry-Level SWE Roles</span>
             <span>•</span>
-            <span>Campus Placements</span>
+            <span>AI &amp; Backend Engineering</span>
             <span>•</span>
-            <span>Hackathons</span>
+            <span>Full-Stack Development</span>
           </div>
 
         </motion.div>
