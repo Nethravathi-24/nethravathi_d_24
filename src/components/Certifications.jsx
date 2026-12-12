@@ -6,6 +6,8 @@ import { certificationsData } from '../data/certifications';
 export const Certifications = () => {
   const [selectedCert, setSelectedCert] = useState(null);
 
+  const isImageFile = (filePath) => /\.(jpe?g|png|webp|gif)$/i.test(filePath || '');
+
   return (
     <section id="certifications" className="py-24 relative bg-[#0B0D06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -76,7 +78,13 @@ export const Certifications = () => {
               <div className="pt-4 border-t border-[#b89b6f]/20 flex items-center justify-between gap-2">
                 <span className="flex items-center space-x-1.5 text-xs font-mono text-emerald-400 shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>{cert.certificateFile ? 'Verified PDF' : 'Verified Credential'}</span>
+                  <span>
+                    {!cert.certificateFile
+                      ? 'Verified Credential'
+                      : isImageFile(cert.certificateFile)
+                      ? 'Verified Certificate'
+                      : 'Verified PDF'}
+                  </span>
                 </span>
 
                 <div className="flex items-center space-x-2">
@@ -172,14 +180,22 @@ export const Certifications = () => {
                 </div>
               </div>
 
-              {/* Embedded PDF Frame if Certificate File is set */}
+              {/* Embedded Certificate Preview (Image or PDF) */}
               {selectedCert.certificateFile && (
-                <div className="rounded-2xl overflow-hidden border border-[#b89b6f]/25 bg-[#070709] h-64 sm:h-80 relative">
-                  <iframe
-                    src={`${selectedCert.certificateFile}#toolbar=0`}
-                    className="w-full h-full border-0"
-                    title={`Certificate Preview - ${selectedCert.name}`}
-                  />
+                <div className="rounded-2xl overflow-hidden border border-[#b89b6f]/25 bg-[#070709] h-64 sm:h-80 relative flex items-center justify-center">
+                  {isImageFile(selectedCert.certificateFile) ? (
+                    <img
+                      src={selectedCert.certificateFile}
+                      alt={`Certificate Preview - ${selectedCert.name}`}
+                      className="w-full h-full object-contain"
+                    />
+                  ) : (
+                    <iframe
+                      src={`${selectedCert.certificateFile}#toolbar=0`}
+                      className="w-full h-full border-0"
+                      title={`Certificate Preview - ${selectedCert.name}`}
+                    />
+                  )}
                 </div>
               )}
 
@@ -188,9 +204,11 @@ export const Certifications = () => {
                 <div className="flex items-center space-x-2 text-xs text-emerald-400 font-mono">
                   <CheckCircle2 className="w-4 h-4" />
                   <span>
-                    {selectedCert.certificateFile
-                      ? 'Verified Official PDF Document'
-                      : 'Verified Credential on Resume'}
+                    {!selectedCert.certificateFile
+                      ? 'Verified Credential on Resume'
+                      : isImageFile(selectedCert.certificateFile)
+                      ? 'Verified Official Certificate'
+                      : 'Verified Official PDF Document'}
                   </span>
                 </div>
 
@@ -203,7 +221,7 @@ export const Certifications = () => {
                       className="inline-flex items-center space-x-2 px-4 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider bg-[#b89b6f] text-[#060701] hover:bg-[#e2d2b8] transition-colors"
                     >
                       <Download className="w-4 h-4" />
-                      <span>Open Full PDF</span>
+                      <span>{isImageFile(selectedCert.certificateFile) ? 'Open Certificate' : 'Open Full PDF'}</span>
                     </a>
                   )}
 

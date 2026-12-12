@@ -5,6 +5,18 @@
 
 export const certificationsData = [
   {
+    id: "icrate-2026-best-paper",
+    name: "Best Paper / Poster Presentation – IC-RATE 2026",
+    issuer: "T. John Institute of Technology (2nd Int'l Conference on RATE-2026)",
+    year: "2026",
+    date: "November 4, 2026",
+    category: "Conference & Research",
+    description: "Certificate of Achievement awarded for \"Best Paper / Poster Presentation\" for the paper titled \"AI-Based Cognitive Burnout Early Warning System\" at the 2nd International Conference on Recent Advancements in Technology and Engineering (RATE-2026), organised by the Dept. of CSE, Data Science, and CSE (IoT).",
+    credentialId: null,
+    credentialUrl: null,
+    certificateFile: "/certificates/icrate-2026-best-paper.jpg"
+  },
+  {
     id: "nptel-cloud-distributed",
     name: "Cloud Computing and Distributed Systems",
     issuer: "NPTEL",
