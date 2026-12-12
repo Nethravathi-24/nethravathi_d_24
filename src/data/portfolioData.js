@@ -363,9 +363,16 @@ export const portfolioData = {
     },
     {
       title: "Hack2Hire 1.0 (Nile Secure) Hackathon – 4th Place",
-      domain: "Category: Agentic AI & Kubernetes",
-      description: "Secured 4th place in the Hack2Hire 1.0 (Nile Secure) hackathon by building an Agentic AI solution for Kubernetes clusters.",
-      badge: "4th Place"
+      domain: "Agentic AI & Kubernetes • Apr 16–29, 2026",
+      description: "Achieved 4th position among Top 50 participants in the Hack2Hire 1.0 hiring-focused hackathon (Nile Secure & T. John Institute of Technology) by building an Agentic AI solution for Kubernetes clusters.",
+      badge: "4th Place • Top 50",
+      photos: [
+        {
+          src: "/awards/hack2hire-certificate.jpg",
+          label: "Certificate of Excellence",
+          caption: "Hack2Hire 1.0 Certificate of Excellence — 4th Position among Top 50 Participants (Apr 16–29, 2026, Nile Secure & T. John Institute of Technology)"
+        }
+      ]
     },
     {
       title: "Indian Skill Development Competition – State-Level (Zonal)",

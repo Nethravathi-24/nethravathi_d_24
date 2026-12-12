@@ -88,13 +88,15 @@ export const Achievements = () => {
 
                 {/* Photo Thumbnail Strip if photos exist */}
                 {item.photos && item.photos.length > 0 && (
-                  <div className="grid grid-cols-3 gap-2.5 pt-2">
+                  <div className={`grid gap-2.5 pt-2 ${item.photos.length === 1 ? 'grid-cols-1' : 'grid-cols-3'}`}>
                     {item.photos.map((photo, pIdx) => (
                       <button
                         key={pIdx}
                         type="button"
                         onClick={() => openGallery(item, pIdx)}
-                        className="relative rounded-xl overflow-hidden border border-[#b89b6f]/25 hover:border-[#b89b6f] transition-all aspect-[4/3] bg-[#0B0D06] group/thumb focus:outline-none focus:ring-1 focus:ring-[#b89b6f]"
+                        className={`relative rounded-xl overflow-hidden border border-[#b89b6f]/25 hover:border-[#b89b6f] transition-all bg-[#0B0D06] group/thumb focus:outline-none focus:ring-1 focus:ring-[#b89b6f] ${
+                          item.photos.length === 1 ? 'aspect-[16/9]' : 'aspect-[4/3]'
+                        }`}
                         title={photo.caption}
                       >
                         <img
@@ -102,7 +104,7 @@ export const Achievements = () => {
                           alt={photo.label}
                           className="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300"
                         />
-                        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-2 py-1 text-left">
+                        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-2.5 py-1.5 text-left">
                           <span className="text-[10px] font-mono text-[#e2d2b8] block truncate">
                             {photo.label}
                           </span>
@@ -127,7 +129,7 @@ export const Achievements = () => {
                       className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#060701] text-[#e2d2b8] border border-[#b89b6f]/40 hover:bg-[#b89b6f] hover:text-[#060701] transition-all"
                     >
                       <Images className="w-3.5 h-3.5" />
-                      <span>View Photos &amp; Certificate</span>
+                      <span>{item.photos.length === 1 ? 'View Certificate' : 'View Photos & Certificate'}</span>
                     </button>
                   )}
 
@@ -239,32 +241,34 @@ export const Achievements = () => {
               </div>
 
               {/* Thumbnail Selector */}
-              <div className="grid grid-cols-3 gap-3 pt-1">
-                {galleryState.item.photos.map((photo, pIdx) => {
-                  const isActive = pIdx === galleryState.index;
-                  return (
-                    <button
-                      key={pIdx}
-                      type="button"
-                      onClick={() => setGalleryState((prev) => ({ ...prev, index: pIdx }))}
-                      className={`rounded-xl overflow-hidden border transition-all text-left bg-[#060701] ${
-                        isActive
-                          ? 'border-[#b89b6f] ring-1 ring-[#b89b6f]'
-                          : 'border-[#b89b6f]/20 opacity-70 hover:opacity-100'
-                      }`}
-                    >
-                      <img
-                        src={photo.src}
-                        alt={photo.label}
-                        className="w-full h-16 sm:h-20 object-cover"
-                      />
-                      <div className="px-2 py-1 text-[10px] font-mono text-[#e2d2b8] truncate">
-                        {photo.label}
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
+              {galleryState.item.photos.length > 1 && (
+                <div className="grid grid-cols-3 gap-3 pt-1">
+                  {galleryState.item.photos.map((photo, pIdx) => {
+                    const isActive = pIdx === galleryState.index;
+                    return (
+                      <button
+                        key={pIdx}
+                        type="button"
+                        onClick={() => setGalleryState((prev) => ({ ...prev, index: pIdx }))}
+                        className={`rounded-xl overflow-hidden border transition-all text-left bg-[#060701] ${
+                          isActive
+                            ? 'border-[#b89b6f] ring-1 ring-[#b89b6f]'
+                            : 'border-[#b89b6f]/20 opacity-70 hover:opacity-100'
+                        }`}
+                      >
+                        <img
+                          src={photo.src}
+                          alt={photo.label}
+                          className="w-full h-16 sm:h-20 object-cover"
+                        />
+                        <div className="px-2 py-1 text-[10px] font-mono text-[#e2d2b8] truncate">
+                          {photo.label}
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </motion.div>
           </motion.div>
         )}
