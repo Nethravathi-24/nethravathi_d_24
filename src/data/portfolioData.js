@@ -225,6 +225,8 @@ export const portfolioData = {
   finalYearProject: {
     title: "Cognitive Early Burnout Analysis Using Explainable AI",
     badge: "Academic Research Showcase",
+    awardBadge: "Best Paper Award — IC-RATE 2026",
+    awardDetail: "Awarded Best Paper / Poster Presentation at the 2nd International Conference on Recent Advancements in Technology and Engineering (IC-RATE 2026) on Nov 4, 2026.",
     concept: "An AI/ML-based research-oriented system focused on analyzing relevant behavioral/work-related indicators and predicting possible early signs of burnout while using Explainable AI techniques to make model predictions easier to understand.",
     disclaimer: "Note: This is an engineering research model designed for feature attribution and predictive risk indicators. It does not provide medical diagnoses or clinical evaluation.",
     keyAreas: [
@@ -336,6 +338,29 @@ export const portfolioData = {
   ],
 
   achievements: [
+    {
+      title: "Best Paper / Poster Presentation – IC-RATE 2026",
+      domain: "2nd International Conference on RATE-2026 • Nov 4, 2026",
+      description: "Awarded Best Paper / Poster Presentation for \"AI-Based Cognitive Burnout Early Warning System\" at the 2nd International Conference on Recent Advancements in Technology and Engineering (IC-RATE 2026), organized by T. John Institute of Technology.",
+      badge: "Best Paper Award",
+      photos: [
+        {
+          src: "/awards/icrate-2026-award.jpg",
+          label: "Award Ceremony",
+          caption: "Receiving the Best Paper Award on stage at IC-RATE 2026"
+        },
+        {
+          src: "/awards/icrate-2026-presentation.jpg",
+          label: "Paper Presentation",
+          caption: "Presenting the AI-Based Cognitive Burnout Early Warning System abstract at IC-RATE 2026"
+        },
+        {
+          src: "/awards/icrate-2026-certificate.jpg",
+          label: "Certificate",
+          caption: "Certificate of Achievement — Best Paper / Poster Presentation, IC-RATE 2026 (Nov 4, 2026)"
+        }
+      ]
+    },
     {
       title: "Hack2Hire 1.0 (Nile Secure) Hackathon – 4th Place",
       domain: "Category: Agentic AI & Kubernetes",

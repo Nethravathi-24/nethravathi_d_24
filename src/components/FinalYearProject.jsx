@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Brain, Cpu, Activity, BarChart3, Search, Sparkles, AlertCircle } from 'lucide-react';
+import { Brain, Cpu, Activity, BarChart3, Search, Sparkles, AlertCircle, Award, ArrowRight } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export const FinalYearProject = () => {
@@ -68,9 +68,20 @@ export const FinalYearProject = () => {
             
             {/* Left Content Column */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#e2d2b8] bg-[#b89b6f]/10 px-3 py-1 rounded-full border border-[#b89b6f]/20">
-                <Brain className="w-4 h-4 text-[#b89b6f]" />
-                <span>AI & Model Interpretability</span>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="inline-flex items-center space-x-2 text-xs font-mono text-[#e2d2b8] bg-[#b89b6f]/10 px-3 py-1 rounded-full border border-[#b89b6f]/20">
+                  <Brain className="w-4 h-4 text-[#b89b6f]" />
+                  <span>AI &amp; Model Interpretability</span>
+                </div>
+                {finalYearProject.awardBadge && (
+                  <a
+                    href="#achievements"
+                    className="inline-flex items-center space-x-1.5 text-xs font-mono font-semibold text-[#060701] bg-[#b89b6f] hover:bg-[#e2d2b8] px-3 py-1 rounded-full transition-colors shadow-md"
+                  >
+                    <Award className="w-3.5 h-3.5" />
+                    <span>{finalYearProject.awardBadge}</span>
+                  </a>
+                )}
               </div>
 
               <h3 className="text-2xl sm:text-4xl font-serif-display font-normal text-white leading-tight">
@@ -80,6 +91,22 @@ export const FinalYearProject = () => {
               <p className="text-neutral-300 text-base sm:text-lg leading-relaxed">
                 {finalYearProject.concept}
               </p>
+
+              {finalYearProject.awardDetail && (
+                <div className="p-4 rounded-xl bg-[#0B0D06] border border-[#b89b6f]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm">
+                  <div className="flex items-start space-x-3 text-[#e2d2b8]">
+                    <Award className="w-5 h-5 text-[#b89b6f] shrink-0 mt-0.5" />
+                    <span>{finalYearProject.awardDetail}</span>
+                  </div>
+                  <a
+                    href="#achievements"
+                    className="inline-flex items-center space-x-1.5 text-xs font-mono font-semibold text-[#b89b6f] hover:text-[#e2d2b8] shrink-0 transition-colors"
+                  >
+                    <span>View Award &amp; Photos</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              )}
 
               {/* Responsible AI Disclaimer Box */}
               <div className="p-4 rounded-xl bg-[#121216] border border-[#b89b6f]/25 flex items-start space-x-3 text-xs sm:text-sm text-neutral-400">
